@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 150" width="80" height="150">
+<defs><linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe6a8"/><stop offset=".6" stop-color="#ffb04a"/><stop offset="1" stop-color="#d86f1f"/></linearGradient></defs>
+<path d="M40 0V14" stroke="#c39b4c" stroke-width="2"/><circle cx="40" cy="18" r="4" fill="none" stroke="#c39b4c" stroke-width="2"/>
+<path d="M22 40C22 30 32 26 40 22C48 26 58 30 58 40Z" fill="#c39b4c" stroke="#8c6a2a" stroke-width="1.2"/>
+<rect x="18" y="40" width="44" height="6" fill="#8c6a2a"/>
+<path d="M20 46H60L56 106H24Z" fill="url(#gl)"/>
+<g fill="none" stroke="#8c6a2a" stroke-width="2.2">
+<path d="M20 46H60L56 106H24Z"/><path d="M33.3 46L32 106M46.7 46L48 106"/>
+<path d="M24 70C24 60 28 56 30 52M56 70C56 60 52 56 50 52M37 68C37 60 39 56 40 52C41 56 43 60 43 68"/>
+</g>
+<path d="M46.47 88.68L42.83 88.83L42.68 92.47L40 90L37.32 92.47L37.17 88.83L33.53 88.68L36 86L33.53 83.32L37.17 83.17L37.32 79.53L40 82L42.68 79.53L42.83 83.17L46.47 83.32L44 86Z" fill="#fff4d6" opacity=".9"/>
+<path d="M22 106H58L52 116H28Z" fill="#c39b4c" stroke="#8c6a2a" stroke-width="1.2"/>
+<path d="M40 116V132" stroke="#c39b4c" stroke-width="2"/><circle cx="40" cy="136" r="4" fill="#c39b4c"/>
+</svg>

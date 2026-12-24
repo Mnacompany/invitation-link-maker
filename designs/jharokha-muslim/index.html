@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-lang="en" class="locked">
+<head>
+<meta charset="utf-8"><script src="./wedding-link.config.js"></script><script src="./wedding-link.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nikah Invitation</title>
+<meta name="description" content="Nikah invitation — Hyderabad. You are warmly invited.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b1029">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nikah Invitation">
+<meta property="og:description" content="Hyderabad. You are warmly invited.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/art/door-left.svg">
+<link rel="preload" as="image" href="assets/art/door-right.svg">
+<link rel="preload" as="image" href="assets/art/frame.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&amp;family=Marcellus+SC&amp;family=Noto+Nastaliq+Urdu:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+<!-- SETTINGS: every couple-specific word the script uses lives here (English "en" + Urdu "ur"). Keep it valid JSON. -->
+<script type="application/json" id="site-data">
+{
+  "couple": {
+    "bride": { "en": "Mehr", "ur": "مہر" },
+    "groom": { "en": "Faiz", "ur": "فیض" },
+    "bride_surname": { "en": "Siddiqui", "ur": "صدیقی" },
+    "groom_surname": { "en": "Qureshi", "ur": "قریشی" }
+  },
+  "city": { "en": "Hyderabad", "ur": "حیدرآباد" },
+  "main_event": "nikah",
+  "whatsapp": "919714257330",
+  "hashtag": "#{groom}FoundHis{bride}",
+  "sound": { "melody": true, "song": "" },
+  "venue": {
+    "name": { "en": "Noor Bagh Gardens", "ur": "نور باغ گارڈنز" },
+    "address": { "en": "Garden Road, Hyderabad, Telangana", "ur": "گارڈن روڈ، حیدرآباد، تلنگانہ" },
+    "map": "Hyderabad, Telangana"
+  },
+  "events": [
+    { "id": "mehndi", "icon": "mehndi", "start": "2027-11-20T18:00", "end": "2027-11-20T22:00",
+      "name": { "en": "Mehndi", "ur": "مہندی" },
+      "about": { "en": "An evening of henna, sweets and laughter with the bride's family.", "ur": "دلہن کے گھر والوں کے ساتھ مہندی، مٹھائی اور ہنسی خوشی کی ایک شام۔" },
+      "venue": { "en": "Siddiqui residence lawns, Banjara Hills, Hyderabad", "ur": "صدیقی رہائش گاہ کا لان، بنجارہ ہلز، حیدرآباد" },
+      "map": "Banjara Hills, Hyderabad",
+      "dress": { "en": "Green & yellow, festive", "ur": "سبز اور پیلا، رنگا رنگ" }, "colors": ["#3f7d3a", "#e3b83c", "#e07a2e"] },
+    { "id": "nikah", "icon": "nikah", "start": "2027-11-21T16:30", "end": "2027-11-21T20:00",
+      "name": { "en": "Nikah", "ur": "نکاح" },
+      "about": { "en": "The Nikah ceremony, followed by dinner.", "ur": "عقدِ نکاح، اس کے بعد عشائیہ۔" },
+      "venue": { "en": "Noor Bagh Gardens, Hyderabad", "ur": "نور باغ گارڈنز، حیدرآباد" },
+      "map": "Hyderabad, Telangana",
+      "dress": { "en": "Ivory, gold & soft pastels", "ur": "آف وائٹ، سنہرا اور ہلکے رنگ" }, "colors": ["#f4ecd8", "#c9a75d", "#cfe0d8"] },
+    { "id": "rukhsati", "icon": "rukhsati", "start": "2027-11-21T21:00", "end": "2027-11-21T22:30",
+      "name": { "en": "Rukhsati", "ur": "رخصتی" },
+      "about": { "en": "The bride's farewell from her family — with duas and happy tears.", "ur": "دلہن کی رخصتی — دعاؤں اور خوشی کے آنسوؤں کے ساتھ۔" },
+      "venue": { "en": "Noor Bagh Gardens, Hyderabad", "ur": "نور باغ گارڈنز، حیدرآباد" },
+      "map": "Hyderabad, Telangana",
+      "dress": { "en": "Traditional — sherwani, gharara, sharara", "ur": "روایتی — شیروانی، غرارہ، شرارہ" }, "colors": ["#7a1f2b", "#c9a75d", "#f4ecd8"] },
+    { "id": "walima", "icon": "walima", "start": "2027-11-22T19:30", "end": "2027-11-22T23:00",
+      "name": { "en": "Walima", "ur": "ولیمہ" },
+      "about": { "en": "The Walima dinner, hosted by the groom's family.", "ur": "دولہا کے گھر والوں کی جانب سے دعوتِ ولیمہ۔" },
+      "venue": { "en": "Qureshi family lawns, Tolichowki, Hyderabad", "ur": "قریشی خاندان کا لان، ٹولی چوکی، حیدرآباد" },
+      "map": "Tolichowki, Hyderabad",
+      "dress": { "en": "Emerald, midnight blue & silver", "ur": "زمردی سبز، گہرا نیلا اور چاندی" }, "colors": ["#0f5a44", "#1b2550", "#c0c4cc"] }
+  ],
+  "contacts": [
+    { "name": { "en": "Imran Qureshi", "ur": "عمران قریشی" }, "role": { "en": "groom's father", "ur": "والدِ دولہا" }, "phone": "+91 97142 57330" },
+    { "name": { "en": "Saleem Siddiqui", "ur": "سلیم صدیقی" }, "role": { "en": "bride's father", "ur": "والدِ دلہن" }, "phone": "+91 97142 57330" },
+    { "name": { "en": "Ayaan", "ur": "ایان" }, "role": { "en": "stay & travel", "ur": "قیام و سفر" }, "phone": "+91 97142 57330" }
+  ],
+  "words": {
+    "and": { "en": "&", "ur": "و" },
+    "plaque_big": { "en": "Aadaab", "ur": "آداب" },
+    "plaque_small": { "en": "You are warmly invited", "ur": "آپ کو بصد خلوص مدعو کیا جاتا ہے" },
+    "plaque_small_to": { "en": "aadaab · you are warmly invited", "ur": "آداب · آپ کو بصد خلوص مدعو کیا جاتا ہے" },
+    "hero_to": { "en": "With respect, for {name}", "ur": "بخدمت {name}" },
+    "date_city": { "en": "{date} · {city}", "ur": "{date} · {city}" },
+    "when": { "en": "{date} · {time} IST", "ur": "{date} · {time} (بھارتی وقت)" },
+    "time_ist": { "en": "{time} IST", "ur": "{time} (بھارتی وقت)" },
+    "moon_after": { "en": "{event} at {time} IST · {venue}", "ur": "{event}: {time} (بھارتی وقت) · {venue}" },
+    "abroad": { "en": "that is {time} where you are", "ur": "یعنی آپ کے ہاں {time}" },
+    "am": { "en": "AM", "ur": "صبح" },
+    "pm": { "en": "PM", "ur": "شام" },
+    "days": { "en": "Days", "ur": "دن" },
+    "hours": { "en": "Hours", "ur": "گھنٹے" },
+    "minutes": { "en": "Minutes", "ur": "منٹ" },
+    "seconds": { "en": "Seconds", "ur": "سیکنڈ" },
+    "cd_done": { "en": "Alhamdulillah — the day has come", "ur": "الحمدللہ — وہ مبارک دن آ گیا" },
+    "dress": { "en": "Dress code", "ur": "لباس" },
+    "directions": { "en": "Directions", "ur": "راستہ" },
+    "gcal": { "en": "Google Calendar", "ur": "گوگل کیلنڈر" },
+    "ics": { "en": "Apple / Outlook", "ur": "ایپل / آؤٹ لک" },
+    "cal_title": { "en": "{event} · {bride} & {groom}", "ur": "{event} · {bride} و {groom}" },
+    "cal_details": { "en": "{event} of {bride} & {groom}. Invitation: {url}", "ur": "{bride} و {groom} کی تقریبِ {event}۔ دعوت نامہ: {url}" },
+    "call": { "en": "Call", "ur": "کال کریں" },
+    "copied": { "en": "Link copied", "ur": "لنک کاپی ہو گیا" },
+    "addr_copied": { "en": "Address copied", "ur": "پتہ کاپی ہو گیا" },
+    "rsvp_need_name": { "en": "Please write your name", "ur": "براہِ کرم اپنا نام لکھیں" },
+    "rsvp_need_event": { "en": "Please choose at least one event", "ur": "براہِ کرم کم از کم ایک تقریب منتخب کریں" },
+    "rsvp_yes": { "en": "Insha'Allah, we will attend", "ur": "ان شاء اللہ، ہم شرکت کریں گے" },
+    "rsvp_no": { "en": "Sorry, we cannot attend", "ur": "معذرت، ہم شرکت نہیں کر سکیں گے" },
+    "rsvp_message": { "en": "Assalamu Alaikum!\nRSVP for the Nikah of {bride} & {groom}\nName: {name}\nReply: {answer}\nGuests: {guests}\nEvents: {events}{note}", "ur": "السلام علیکم!\n{bride} و {groom} کے نکاح کے لیے جواب\nنام: {name}\nجواب: {answer}\nمہمان: {guests}\nتقریبات: {events}{note}" },
+    "rsvp_note": { "en": "\nDua / note: {note}", "ur": "\nدعا / پیغام: {note}" },
+    "thanks_title": { "en": "JazakAllah Khair, {name}!", "ur": "جزاک اللہ خیر، {name}!" },
+    "thanks_yes": { "en": "Your reply is ready in WhatsApp — please press send. We look forward to welcoming you, Insha'Allah.", "ur": "آپ کا جواب واٹس ایپ میں تیار ہے — براہِ کرم بھیج دیں۔ ان شاء اللہ ہمیں آپ کے استقبال کا انتظار رہے گا۔" },
+    "thanks_no": { "en": "Your reply is ready in WhatsApp — please press send. We will miss you; please keep us in your duas.", "ur": "آپ کا جواب واٹس ایپ میں تیار ہے — براہِ کرم بھیج دیں۔ ہمیں آپ کی کمی محسوس ہوگی، ہمیں اپنی دعاؤں میں یاد رکھیں۔" },
+    "share_text": { "en": "You are invited to the Nikah of {bride} & {groom} — {date}, {city}.", "ur": "{bride} و {groom} کے نکاح میں آپ مدعو ہیں — {date}، {city}۔" },
+    "title": { "en": "{bride} & {groom} · Nikah · {date}", "ur": "{bride} و {groom} · نکاح · {date}" },
+    "sound_on": { "en": "Turn sound on", "ur": "آواز چلائیں" },
+    "sound_off": { "en": "Turn sound off", "ur": "آواز بند کریں" }
+  },
+  "months": {
+    "en": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+    "ur": ["جنوری", "فروری", "مارچ", "اپریل", "مئی", "جون", "جولائی", "اگست", "ستمبر", "اکتوبر", "نومبر", "دسمبر"]
+  },
+  "weekdays": {
+    "en": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "ur": ["اتوار", "پیر", "منگل", "بدھ", "جمعرات", "جمعہ", "ہفتہ"]
+  },
+  "digits": { "ur": "۰۱۲۳۴۵۶۷۸۹" }
+}
+</script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+
+<!-- ============ OPENING: the closed jharokha ============ -->
+<div class="opening" id="opening">
+  <div class="op-wall"></div>
+  <div class="op-stage">
+    <div class="jk" id="jk" role="button" tabindex="0" aria-label="Open the window / کھڑکی کھولیں">
+      <div class="jk-view">
+        <img class="jk-garden" src="assets/art/garden.svg" alt="">
+        <div class="jk-glow"></div>
+      </div>
+      <img class="jk-frame" src="assets/art/frame.svg" alt="">
+      <div class="jk-doors">
+        <div class="door door-l"><img src="assets/art/door-left.svg" alt="" draggable="false"><i class="shade"></i></div>
+        <div class="door door-r"><img src="assets/art/door-right.svg" alt="" draggable="false"><i class="shade"></i></div>
+      </div>
+      <div class="plaque" id="plaque" aria-live="polite">
+        <span class="plaque-mono" data-bind="mono"></span>
+        <span class="plaque-big" id="plaqueBig"></span>
+        <span class="plaque-small" id="plaqueSmall"></span>
+      </div>
+    </div>
+    <p class="op-hint"><span lang="en">Tap the window, or swipe the shutters apart</span><span lang="ur">کھڑکی کو چھوئیں، یا دونوں پٹ ہٹا کر کھولیں</span></p>
+    <button class="op-skip" id="opSkip" type="button"><span lang="en">Open invitation</span><span lang="ur">دعوت نامہ کھولیں</span></button>
+  </div>
+</div>
+
+<div class="controls">
+  <button class="ctl ctl-lang" id="langBtn" type="button" aria-label="Language / زبان"><span lang="en" class="ur-font">اردو</span><span lang="ur" class="en-font">English</span></button>
+  <button class="ctl ctl-sound" id="soundBtn" type="button" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="wave" d="M16 8.5c1.2 1 1.2 6 0 7M18.5 6c2.4 2.2 2.4 9.8 0 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="cross" d="M16.5 9.5l5 5m0-5l-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+  </button>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO: the moonlit garden ============ -->
+<header class="hero" id="top">
+  <img class="hero-art" src="assets/art/garden.svg" alt="">
+  <div class="hero-shade"></div>
+  <div class="hero-text">
+    <p class="bismillah" lang="ar" dir="rtl">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+    <p class="hero-to" id="heroTo" hidden></p>
+    <p class="kicker"><span lang="en">The Nikah of</span><span lang="ur">تقریبِ نکاح</span></p>
+    <h1 class="names"><span class="nm" data-bind="bride"></span><span class="amp" data-bind="and"></span><span class="nm" data-bind="groom"></span></h1>
+    <p class="hero-date" data-bind="dateCity"></p>
+  </div>
+  <a class="scroll-cue" href="#invite" aria-label="Scroll down"><span lang="en">Scroll</span><span lang="ur">نیچے دیکھیں</span><i></i></a>
+</header>
+
+<!-- ============ THE INVITATION ============ -->
+<section class="sec sec-ivory" id="invite">
+  <div class="sec-head reveal">
+    <p class="kicker"><span lang="en">Invitation</span><span lang="ur">دعوت نامہ</span></p>
+    <img class="divider" src="assets/art/divider.svg" alt="">
+  </div>
+  <article class="card reveal">
+    <img class="card-cap" src="assets/art/arch-cap.svg" alt="">
+    <div class="card-body">
+      <p class="card-mono" data-bind="mono"></p>
+      <p class="card-top"><span lang="en">With the blessings of Allah, the Most Merciful</span><span lang="ur">اللہ تعالیٰ کے فضل و کرم سے</span></p>
+      <p class="card-small"><span lang="en">Together with their families</span><span lang="ur">اپنے اہلِ خانہ کے ہمراہ</span></p>
+      <p class="card-name" data-bind="brideFull"></p>
+      <p class="card-parents"><span lang="en">daughter of Janab Saleem Siddiqui &amp; Mohtarma Nasreen Siddiqui</span><span lang="ur">دختر جناب سلیم صدیقی و محترمہ نسرین صدیقی</span></p>
+      <p class="card-and" data-bind="and"></p>
+      <p class="card-name" data-bind="groomFull"></p>
+      <p class="card-parents"><span lang="en">son of Janab Imran Qureshi &amp; Mohtarma Shabana Qureshi</span><span lang="ur">فرزند جناب عمران قریشی و محترمہ شبانہ قریشی</span></p>
+      <p class="card-req"><span lang="en">request the honour of your presence at their Nikah</span><span lang="ur">اپنی تقریبِ نکاح میں آپ کی شرکت کے متمنی ہیں</span></p>
+      <p class="card-when" data-bind="mainWhen"></p>
+      <p class="card-where" data-bind="mainVenue"></p>
+      <img class="divider" src="assets/art/divider.svg" alt="">
+      <p class="card-dua"><span lang="en">May Allah bless them both, shower His barakah upon them, and keep them together in goodness. Ameen.</span><span lang="ur">اللہ تعالیٰ دونوں کو برکت عطا فرمائے، ان پر اپنی رحمتیں نازل فرمائے اور انہیں ہمیشہ خیر و عافیت کے ساتھ یکجا رکھے۔ آمین</span></p>
+    </div>
+  </article>
+</section>
+
+<!-- ============ THE FAMILIES ============ -->
+<section class="sec sec-ivory2" id="families">
+  <div class="sec-head reveal">
+    <p class="kicker"><span lang="en">About the families</span><span lang="ur">دونوں خاندان</span></p>
+    <h2><span lang="en">Two families, one dua</span><span lang="ur">دو خاندان، ایک دعا</span></h2>
+    <img class="divider" src="assets/art/divider.svg" alt="">
+  </div>
+  <div class="fam-grid">
+    <div class="fam reveal">
+      <h3><span lang="en">The bride's family</span><span lang="ur">دلہن کا خاندان</span></h3>
+      <dl>
+        <dt><span lang="en">Grandparents (Dada &amp; Dadi)</span><span lang="ur">دادا و دادی</span></dt>
+        <dd><span lang="en">Janab Abdul Hameed Siddiqui &amp; Mohtarma Zubaida Begum</span><span lang="ur">جناب عبدالحمید صدیقی و محترمہ زبیدہ بیگم</span></dd>
+        <dt><span lang="en">Parents</span><span lang="ur">والدین</span></dt>
+        <dd><span lang="en">Janab Saleem Siddiqui &amp; Mohtarma Nasreen Siddiqui</span><span lang="ur">جناب سلیم صدیقی و محترمہ نسرین صدیقی</span></dd>
+        <dt><span lang="en">Sister &amp; brother</span><span lang="ur">بہن بھائی</span></dt>
+        <dd><span lang="en">Zoya &amp; Arham</span><span lang="ur">زویا و ارحم</span></dd>
+      </dl>
+    </div>
+    <div class="fam reveal">
+      <h3><span lang="en">The groom's family</span><span lang="ur">دولہا کا خاندان</span></h3>
+      <dl>
+        <dt><span lang="en">Grandparents (Dada &amp; Dadi)</span><span lang="ur">دادا و دادی</span></dt>
+        <dd><span lang="en">Janab Rafiq Ahmed Qureshi &amp; Mohtarma Ruqaiya Begum</span><span lang="ur">جناب رفیق احمد قریشی و محترمہ رقیہ بیگم</span></dd>
+        <dt><span lang="en">Parents</span><span lang="ur">والدین</span></dt>
+        <dd><span lang="en">Janab Imran Qureshi &amp; Mohtarma Shabana Qureshi</span><span lang="ur">جناب عمران قریشی و محترمہ شبانہ قریشی</span></dd>
+        <dt><span lang="en">Sister &amp; brother</span><span lang="ur">بہن بھائی</span></dt>
+        <dd><span lang="en">Sana &amp; Danish</span><span lang="ur">ثنا و دانش</span></dd>
+      </dl>
+    </div>
+  </div>
+  <p class="fam-note reveal"><span lang="en">With love and duas from all the Siddiqui and Qureshi families</span><span lang="ur">تمام صدیقی اور قریشی خاندان کی جانب سے محبت اور دعاؤں کے ساتھ</span></p>
+</section>
+
+<!-- ============ DATE: the crescent moon waxes ============ -->
+<section class="sec sec-night" id="date">
+  <div class="sec-head reveal">
+    <p class="kicker"><span lang="en">Written in moonlight</span><span lang="ur">چاندنی میں لکھی تاریخ</span></p>
+    <h2><span lang="en">The date</span><span lang="ur">تاریخ</span></h2>
+  </div>
+  <div class="moon-wrap">
+    <div class="moon-halo" id="moonHalo"></div>
+    <svg class="moon" id="moon" viewBox="0 0 300 300" role="button" tabindex="0" aria-label="Moon / چاند">
+      <defs>
+        <radialGradient id="mg" cx=".62" cy=".38" r=".78"><stop offset="0" stop-color="#fffcef"/><stop offset=".6" stop-color="#f6e7bd"/><stop offset="1" stop-color="#d8bd78"/></radialGradient>
+        <clipPath id="litClip"><path id="litClipPath" d="M150 40Z"/></clipPath>
+      </defs>
+      <circle cx="150" cy="150" r="110" fill="#131a40"/>
+      <circle cx="150" cy="150" r="109" fill="none" stroke="#f3e2b0" stroke-opacity=".22" stroke-width="2"/>
+      <path id="litPath" d="M150 40Z" fill="url(#mg)"/>
+      <g clip-path="url(#litClip)" fill="#cdb27a" opacity=".35">
+        <ellipse cx="118" cy="110" rx="26" ry="18"/><ellipse cx="182" cy="96" rx="16" ry="12"/><ellipse cx="170" cy="196" rx="30" ry="20"/><ellipse cx="108" cy="190" rx="14" ry="10"/>
+      </g>
+      <g clip-path="url(#litClip)" class="moon-text">
+        <text x="150" y="98" id="mWeek"></text>
+        <text x="150" y="172" id="mDay" class="m-big"></text>
+        <text x="150" y="210" id="mMonth"></text>
+        <text x="150" y="240" id="mYear"></text>
+      </g>
+    </svg>
+  </div>
+  <p class="moon-hint" id="moonHint"><span lang="en">Touch the crescent, or slide your finger over it, and let it grow into a full moon</span><span lang="ur">ہلال کو چھوئیں یا اس پر انگلی پھیریں، اور اسے پورا چاند بننے دیں</span></p>
+  <button class="btn btn-ghost" id="moonBtn" type="button"><span lang="en">Show the date</span><span lang="ur">تاریخ دیکھیں</span></button>
+  <p class="moon-after" id="moonAfter" hidden></p>
+
+  <div class="cd reveal" id="countdown">
+    <p class="kicker"><span lang="en">Counting the days</span><span lang="ur">دن گنے جا رہے ہیں</span></p>
+    <div class="cd-star">
+      <svg viewBox="0 0 200 200" aria-hidden="true">
+        <rect x="38" y="38" width="124" height="124" fill="#0f4a3a" stroke="#c39b4c" stroke-width="2.5"/>
+        <rect x="38" y="38" width="124" height="124" fill="#0f4a3a" stroke="#c39b4c" stroke-width="2.5" transform="rotate(45 100 100)"/>
+        <rect x="40" y="40" width="120" height="120" fill="#0f4a3a"/>
+        <circle cx="100" cy="100" r="58" fill="none" stroke="#c39b4c" stroke-width="1" stroke-dasharray="2 4"/>
+      </svg>
+      <div class="cd-days"><b id="cdD">0</b><span id="cdDL"></span></div>
+    </div>
+    <div class="cd-row">
+      <div class="cd-oct"><b id="cdH">0</b><span id="cdHL"></span></div>
+      <div class="cd-oct"><b id="cdM">0</b><span id="cdML"></span></div>
+      <div class="cd-oct"><b id="cdS">0</b><span id="cdSL"></span></div>
+    </div>
+    <p class="cd-done" id="cdDone" hidden></p>
+  </div>
+</section>
+
+<!-- ============ EVENTS (rendered from the settings block) ============ -->
+<section class="sec sec-emerald" id="events">
+  <div class="sec-head reveal">
+    <p class="kicker"><span lang="en">The celebrations</span><span lang="ur">تقریبات</span></p>
+    <h2><span lang="en">Four evenings, one blessing</span><span lang="ur">چار شامیں، ایک برکت</span></h2>
+    <img class="divider" src="assets/art/divider.svg" alt="">
+  </div>
+  <div class="ev-grid" id="evGrid"></div>
+</section>
+
+<!-- ============ STORY: lantern by lantern ============ -->
+<section class="sec sec-indigo" id="story">
+  <div class="sec-head reveal">
+    <p class="kicker"><span lang="en">Our story</span><span lang="ur">ہماری کہانی</span></p>
+    <h2><span lang="en">Lantern by lantern</span><span lang="ur">قندیل بہ قندیل</span></h2>
+  </div>
+  <ol class="lanterns">
+    <li class="lt">
+      <div class="lt-lamp"><i class="lt-glow"></i><img src="assets/art/lantern.svg" alt=""></div>
+      <div class="lt-text">
+        <p class="lt-year"><span lang="en">2019</span><span lang="ur">۲۰۱۹</span></p>
+        <h3><span lang="en">The first meeting</span><span lang="ur">پہلی ملاقات</span></h3>
+        <p><span lang="en">One Eid, one dastarkhwan, two families — and a book of poems that was borrowed and never returned.</span><span lang="ur">ایک عید، ایک دسترخوان، دو خاندان — اور شاعری کی ایک کتاب جو مانگی گئی اور کبھی واپس نہ ہوئی۔</span></p>
+      </div>
+    </li>
+    <li class="lt">
+      <div class="lt-lamp"><i class="lt-glow"></i><img src="assets/art/lantern.svg" alt=""></div>
+      <div class="lt-text">
+        <p class="lt-year"><span lang="en">2022</span><span lang="ur">۲۰۲۲</span></p>
+        <h3><span lang="en">The friendship</span><span lang="ur">دوستی</span></h3>
+        <p><span lang="en">Many family visits, endless Irani chai, and two people who never ran out of things to say.</span><span lang="ur">بار بار خاندانی ملاقاتیں، ایرانی چائے کے دور، اور دو لوگ جن کی باتیں کبھی ختم نہ ہوئیں۔</span></p>
+      </div>
+    </li>
+    <li class="lt">
+      <div class="lt-lamp"><i class="lt-glow"></i><img src="assets/art/lantern.svg" alt=""></div>
+      <div class="lt-text">
+        <p class="lt-year"><span lang="en">2026</span><span lang="ur">۲۰۲۶</span></p>
+        <h3><span lang="en">The rishta</span><span lang="ur">رشتہ</span></h3>
+        <p><span lang="en">The elders met, sweets went round, and both families said “Mubarak”.</span><span lang="ur">بزرگوں کی ملاقات ہوئی، مٹھائی بٹی، اور دونوں گھرانوں نے کہا ”مبارک ہو“۔</span></p>
+      </div>
+    </li>
+    <li class="lt">
+      <div class="lt-lamp"><i class="lt-glow"></i><img src="assets/art/lantern.svg" alt=""></div>
+      <div class="lt-text">
+        <p class="lt-year"><span lang="en">2027</span><span lang="ur">۲۰۲۷</span></p>
+        <h3><span lang="en">Qubool hai</span><span lang="ur">قبول ہے</span></h3>
+        <p><span lang="en">A new chapter begins — and we would love you to be part of it.</span><span lang="ur">ایک نیا باب شروع ہوتا ہے — اور ہماری خواہش ہے کہ آپ بھی اس کا حصہ بنیں۔</span></p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<!-- ============ VENUE ============ -->
+<section class="sec sec-ivory" id="venue">
+  <div class="sec-head reveal">
+    <p class="kicker"><span lang="en">The venue</span><span lang="ur">مقام</span></p>
+    <h2 id="venueName"></h2>
+    <img class="divider" src="assets/art/divider.svg" alt="">
+  </div>
+  <img class="plan reveal" src="assets/art/charbagh.svg" alt="">
+  <p class="venue-addr" id="venueAddr"></p>
+  <div class="btns">
+    <a class="btn btn-primary" id="venueMap" target="_blank" rel="noopener"><span lang="en">Directions</span><span lang="ur">راستہ دیکھیں</span></a>
+    <button class="btn btn-ghost" id="copyAddr" type="button"><span lang="en">Copy address</span><span lang="ur">پتہ کاپی کریں</span></button>
+  </div>
+</section>
+
+<!-- ============ GOOD TO KNOW + CONTACTS ============ -->
+<section class="sec sec-emerald" id="info">
+  <div class="sec-head reveal">
+    <p class="kicker"><span lang="en">Good to know</span><span lang="ur">ضروری معلومات</span></p>
+    <img class="divider" src="assets/art/divider.svg" alt="">
+  </div>
+  <div class="info-grid">
+    <div class="info reveal"><h3><span lang="en">Stay</span><span lang="ur">قیام</span></h3>
+      <p><span lang="en">Rooms near the venue are kept for guests from out of town. Call Ayaan and he will arrange yours.</span><span lang="ur">باہر سے آنے والے مہمانوں کے لیے مقام کے قریب کمرے رکھے گئے ہیں۔ ایان کو فون کریں، وہ انتظام کر دیں گے۔</span></p></div>
+    <div class="info reveal"><h3><span lang="en">Travel</span><span lang="ur">سفر</span></h3>
+      <p><span lang="en">The venue is about 45 minutes from Hyderabad airport. Parking is available at the gate.</span><span lang="ur">مقام حیدرآباد ایئرپورٹ سے تقریباً ۴۵ منٹ کے فاصلے پر ہے۔ دروازے پر پارکنگ دستیاب ہے۔</span></p></div>
+    <div class="info reveal"><h3><span lang="en">Weather</span><span lang="ur">موسم</span></h3>
+      <p><span lang="en">Evenings in Hyderabad are usually pleasant. Bring a light shawl for the garden.</span><span lang="ur">حیدرآباد کی شامیں عموماً خوشگوار ہوتی ہیں۔ باغ کے لیے ہلکی شال ساتھ رکھیں۔</span></p></div>
+    <div class="info reveal"><h3><span lang="en">Namaz</span><span lang="ur">نماز</span></h3>
+      <p><span lang="en">A quiet place for Maghrib and Isha namaz is arranged at the venue.</span><span lang="ur">مقام پر مغرب اور عشاء کی نماز کے لیے پُرسکون جگہ کا انتظام ہے۔</span></p></div>
+  </div>
+  <h3 class="contacts-title"><span lang="en">Call us</span><span lang="ur">رابطہ</span></h3>
+  <ul class="contacts" id="contacts"></ul>
+</section>
+
+<!-- ============ RSVP (opens WhatsApp only) ============ -->
+<section class="sec sec-ivory2" id="rsvp">
+  <div class="sec-head reveal">
+    <p class="kicker"><span lang="en">RSVP</span><span lang="ur">جواب</span></p>
+    <h2><span lang="en">Will you join us?</span><span lang="ur">کیا آپ تشریف لائیں گے؟</span></h2>
+    <img class="divider" src="assets/art/divider.svg" alt="">
+  </div>
+  <form class="rsvp-card" id="rsvpForm" novalidate>
+    <label class="field"><span class="lbl"><span lang="en">Your name</span><span lang="ur">آپ کا نام</span></span>
+      <input id="rName" type="text" autocomplete="name" maxlength="80" data-ph-en="e.g. Sharma Family" data-ph-ur="مثلاً شرما فیملی"></label>
+    <div class="choice" role="radiogroup">
+      <label><input type="radio" name="ans" value="yes" checked><span><span lang="en">Insha'Allah, we will come</span><span lang="ur">ان شاء اللہ، ہم آئیں گے</span></span></label>
+      <label><input type="radio" name="ans" value="no"><span><span lang="en">Sorry, we can't make it</span><span lang="ur">معذرت، ہم نہیں آ سکیں گے</span></span></label>
+    </div>
+    <div class="guests" id="guestsRow">
+      <span class="lbl"><span lang="en">How many guests?</span><span lang="ur">کتنے مہمان؟</span></span>
+      <div class="stepper"><button type="button" id="gMinus" aria-label="−">−</button><output id="gCount">2</output><button type="button" id="gPlus" aria-label="+">+</button></div>
+    </div>
+    <fieldset class="ev-checks" id="evChecks"><legend class="lbl"><span lang="en">Which events?</span><span lang="ur">کون سی تقریبات؟</span></legend><div id="rEvents"></div></fieldset>
+    <label class="field"><span class="lbl"><span lang="en">A dua or a note (optional)</span><span lang="ur">دعا یا پیغام (اختیاری)</span></span>
+      <textarea id="rNote" rows="3" maxlength="400"></textarea></label>
+    <p class="err" id="rErr" hidden></p>
+    <button class="btn btn-primary btn-wide" type="submit"><span lang="en">Send on WhatsApp</span><span lang="ur">واٹس ایپ پر بھیجیں</span></button>
+    <p class="fine"><span lang="en">Your reply opens WhatsApp with a ready message — nothing is stored on this page.</span><span lang="ur">آپ کا جواب واٹس ایپ میں ایک تیار پیغام کے ساتھ کھلے گا — اس صفحے پر کچھ محفوظ نہیں ہوتا۔</span></p>
+  </form>
+  <div class="thanks" id="thanks" hidden tabindex="-1">
+    <div class="thanks-moon"><i></i></div>
+    <h3 id="thanksTitle"></h3>
+    <p id="thanksText"></p>
+    <button class="btn btn-ghost" id="thanksEdit" type="button"><span lang="en">Change my reply</span><span lang="ur">جواب بدلیں</span></button>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <img class="foot-moon" src="assets/favicon.svg" alt="">
+  <p class="foot-names"><span data-bind="bride"></span> <span data-bind="and"></span> <span data-bind="groom"></span></p>
+  <p class="foot-tag" id="hashtag"></p>
+  <button class="btn btn-gold" id="shareBtn" type="button"><span lang="en">Share the invitation</span><span lang="ur">دعوت نامہ شیئر کریں</span></button>
+  <p class="foot-line"><span lang="en">With duas, the Siddiqui &amp; Qureshi families</span><span lang="ur">دعاؤں کے ساتھ، صدیقی و قریشی خاندان</span></p>
+
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><style>.opening{display:none}html.locked{overflow:auto}</style></noscript>
+</body>
+</html>

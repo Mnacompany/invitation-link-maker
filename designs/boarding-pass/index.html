@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><script src="./wedding-link.config.js"></script><script src="./wedding-link.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wedding Invitation</title>
+<meta name="description" content="Your boarding pass to our beach wedding in South Goa. Tear the stub and fly with us.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0f7c7b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Flight to Forever · Wedding Invitation">
+<meta property="og:description" content="Your boarding pass to our beach wedding in South Goa. Tear the stub and fly with us!">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Caveat:wght@500;700&amp;family=Baloo+2:wght@500;600;700;800&amp;family=Kalam:wght@400;700&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+
+<!-- ===== SETTINGS: every couple-specific word, date and number. Change them here (valid JSON). =====
+  Times are India time (IST). "main_event" is the wedding day: ?date= in the link moves it, the others follow.
+  Words in {curly} brackets are filled in by the page: {bride} {groom} {name} {event} {time} {place} ... -->
+<script type="application/json" id="site-data">
+{
+  "bride": { "en": "Maya", "hi": "माया" },
+  "groom": { "en": "Neil", "hi": "नील" },
+  "main_event": "pheras",
+  "whatsapp": "919714257330",
+  "song": "",
+  "live_url": "",
+  "hashtag": "#{bride}And{groom}TakeOff",
+  "title": { "en": "{bride} & {groom} — Flight to Forever", "hi": "{bride} और {groom} — हमेशा की उड़ान" },
+  "share_text": { "en": "{bride} & {groom} are getting married by the sea in South Goa! Here is your boarding pass:", "hi": "{bride} और {groom} दक्षिण गोवा में समुद्र किनारे शादी कर रहे हैं! यह रहा आपका बोर्डिंग पास:" },
+  "flight": "FW 2027",
+  "events": [
+    { "id": "mehendi", "date": "2027-12-18", "start": "16:00", "end": "19:30", "gate": "A1",
+      "name": { "en": "Mehendi", "hi": "मेहंदी" }, "board": { "en": "MEHENDI", "hi": "मेहंदी" },
+      "venue": { "en": "Palm Garden Lawn, Coral Cove Beach Resort, South Goa", "hi": "पाम गार्डन लॉन, कोरल कोव बीच रिज़ॉर्ट, दक्षिण गोवा" },
+      "map": "Coral Cove Beach Resort, South Goa",
+      "dress": { "en": "Greens and sunny yellows — floaty and comfy", "hi": "हरा और धूप-सा पीला — हल्के, आरामदेह कपड़े" },
+      "colours": ["#3f9b5b", "#a6cf4f", "#f5c542"],
+      "note": { "en": "Henna artists from 3:30 PM, chaat and music by the pool.", "hi": "दोपहर 3:30 से मेहंदी वाले, पूल के पास चाट और संगीत।" } },
+    { "id": "haldi", "date": "2027-12-19", "start": "10:00", "end": "12:30", "gate": "B4",
+      "name": { "en": "Haldi by the beach", "hi": "समुद्र किनारे हल्दी" }, "board": { "en": "HALDI", "hi": "हल्दी" },
+      "venue": { "en": "The beach in front of Coral Cove Beach Resort, South Goa", "hi": "कोरल कोव बीच रिज़ॉर्ट के सामने का समुद्र तट, दक्षिण गोवा" },
+      "map": "Coral Cove Beach Resort, South Goa",
+      "dress": { "en": "Yellow and white — clothes you don't mind getting haldi on", "hi": "पीला और सफ़ेद — ऐसे कपड़े जिन पर हल्दी लग जाए तो चिंता न हो" },
+      "colours": ["#f7c948", "#fff4d6", "#f39c32"],
+      "note": { "en": "Barefoot on the sand, then a dip in the sea!", "hi": "रेत पर नंगे पाँव, फिर समुद्र में डुबकी!" } },
+    { "id": "sangeet", "date": "2027-12-19", "start": "19:30", "end": "23:30", "gate": "C7",
+      "name": { "en": "Sangeet", "hi": "संगीत" }, "board": { "en": "SANGEET", "hi": "संगीत" },
+      "venue": { "en": "Sunset Deck, Coral Cove Beach Resort, South Goa", "hi": "सनसेट डेक, कोरल कोव बीच रिज़ॉर्ट, दक्षिण गोवा" },
+      "map": "Coral Cove Beach Resort, South Goa",
+      "dress": { "en": "Party sparkle — jewel tones and sequins", "hi": "पार्टी की चमक — गहरे रंग और सितारे" },
+      "colours": ["#1f6f8b", "#b23a6f", "#d9a21b"],
+      "note": { "en": "Both families have been rehearsing. Be ready to dance!", "hi": "दोनों परिवार रिहर्सल कर रहे हैं। नाचने के लिए तैयार रहिए!" } },
+    { "id": "pheras", "date": "2027-12-20", "start": "17:15", "end": "19:30", "gate": "S1",
+      "name": { "en": "Pheras at sunset", "hi": "सूर्यास्त पर फेरे" }, "board": { "en": "PHERAS", "hi": "फेरे" },
+      "venue": { "en": "On the beach, Coral Cove Beach Resort, South Goa", "hi": "समुद्र तट पर, कोरल कोव बीच रिज़ॉर्ट, दक्षिण गोवा" },
+      "map": "Coral Cove Beach Resort, South Goa",
+      "dress": { "en": "Pastels and ivory — light fabrics for the sea breeze", "hi": "हल्के पेस्टल और आइवरी — समुद्री हवा के लिए हल्का कपड़ा" },
+      "colours": ["#f6cbb7", "#fff6e8", "#a8d5cf"],
+      "note": { "en": "The pheras begin as the sun goes down. Please be seated by 5 PM.", "hi": "सूरज ढलते ही फेरे शुरू होंगे। कृपया शाम 5 बजे तक बैठ जाइए।" } },
+    { "id": "afterparty", "date": "2027-12-20", "start": "22:00", "end": "01:30", "gate": "Z9",
+      "name": { "en": "After-party", "hi": "आफ़्टर-पार्टी" }, "board": { "en": "PARTY", "hi": "पार्टी" },
+      "venue": { "en": "Beach Shack Bar, Coral Cove Beach Resort, South Goa", "hi": "बीच शैक बार, कोरल कोव बीच रिज़ॉर्ट, दक्षिण गोवा" },
+      "map": "Coral Cove Beach Resort, South Goa",
+      "dress": { "en": "All white with a pop of neon", "hi": "पूरा सफ़ेद, साथ में कोई चटक नियॉन रंग" },
+      "colours": ["#ffffff", "#39e48a", "#ff4fa3"],
+      "note": { "en": "Dancing on the sand till late. Flip-flops allowed!", "hi": "देर रात तक रेत पर नाच। चप्पलें चलेंगी!" } }
+  ],
+  "story": [
+    { "place": { "en": "PUNE", "hi": "पुणे" }, "year": "2019", "shape": "circle", "ink": "#0f7c7b",
+      "title": { "en": "First boarding", "hi": "पहली मुलाक़ात" },
+      "text": { "en": "Met at a college quiz night. Her team won. He asked for a rematch — over coffee.", "hi": "कॉलेज की क्विज़ नाइट में मिले। उसकी टीम जीती। उसने दोबारा मुक़ाबला माँगा — कॉफ़ी पर।" } },
+    { "place": { "en": "MUMBAI", "hi": "मुंबई" }, "year": "2021", "shape": "rect", "ink": "#e2513f",
+      "title": { "en": "First date", "hi": "पहली डेट" },
+      "text": { "en": "Cutting chai by the sea in a monsoon downpour. Neither of them minded the rain.", "hi": "मानसून की तेज़ बारिश में समुद्र किनारे कटिंग चाय। बारिश की किसी को परवाह नहीं थी।" } },
+    { "place": { "en": "LISBON", "hi": "लिस्बन" }, "year": "2023", "shape": "oval", "ink": "#4b3f8f",
+      "title": { "en": "First trip abroad", "hi": "पहली विदेश यात्रा" },
+      "text": { "en": "They missed the last tram and found the best sunset of their lives.", "hi": "आख़िरी ट्राम छूट गई और ज़िंदगी का सबसे सुंदर सूर्यास्त मिल गया।" } },
+    { "place": { "en": "GOA", "hi": "गोवा" }, "year": "2025", "shape": "octagon", "ink": "#2f7d4f",
+      "title": { "en": "The question", "hi": "वो सवाल" },
+      "text": { "en": "Low tide, a quiet beach, one knee in the sand. She said yes before he finished.", "hi": "भाटा, शांत समुद्र तट, रेत में एक घुटना। उसके सवाल पूरा करने से पहले ही उसने हाँ कह दी।" } },
+    { "place": { "en": "GOA", "hi": "गोवा" }, "year": "{year}", "shape": "circle", "ink": "#e2513f", "final": true,
+      "title": { "en": "Final destination: forever", "hi": "आख़िरी मंज़िल: हमेशा" },
+      "text": { "en": "And your seat is right next to us.", "hi": "और आपकी सीट ठीक हमारे बगल में है।" } }
+  ],
+  "weather": [
+    { "temp": "20–32 °C", "sunset": "6:20 PM", "en": "Dry, sunny and pleasant; cool mornings.", "hi": "सूखा, धूप भरा और सुहाना; सुबह हल्की ठंडक।" },
+    { "temp": "21–32 °C", "sunset": "6:35 PM", "en": "Dry and sunny, a lovely sea breeze.", "hi": "सूखा और धूप भरा, प्यारी समुद्री हवा।" },
+    { "temp": "23–33 °C", "sunset": "6:45 PM", "en": "Warm and getting humid; carry cotton.", "hi": "गर्म और थोड़ी उमस; सूती कपड़े रखें।" },
+    { "temp": "25–33 °C", "sunset": "6:50 PM", "en": "Hot and humid; evenings by the sea are best.", "hi": "गर्म और उमस भरा; शामें समुद्र किनारे सबसे अच्छी।" },
+    { "temp": "27–33 °C", "sunset": "7:00 PM", "en": "Hot, humid, the odd pre-monsoon shower.", "hi": "गर्म, उमस, कभी-कभी मानसून से पहले की बौछार।" },
+    { "temp": "25–30 °C", "sunset": "7:10 PM", "en": "Monsoon — heavy rain; pack an umbrella.", "hi": "मानसून — तेज़ बारिश; छाता ज़रूर रखें।" },
+    { "temp": "24–29 °C", "sunset": "7:15 PM", "en": "Peak monsoon — green, wet and rough seas.", "hi": "भरपूर मानसून — हरियाली, बारिश और ऊँची लहरें।" },
+    { "temp": "24–29 °C", "sunset": "7:00 PM", "en": "Monsoon showers, lush and green.", "hi": "मानसून की बौछारें, चारों ओर हरियाली।" },
+    { "temp": "24–30 °C", "sunset": "6:40 PM", "en": "Rain easing off; warm and humid.", "hi": "बारिश कम होती हुई; गर्म और उमस भरा।" },
+    { "temp": "24–32 °C", "sunset": "6:20 PM", "en": "Warm, a few late showers.", "hi": "गर्म, कभी-कभार बारिश।" },
+    { "temp": "22–33 °C", "sunset": "6:05 PM", "en": "Dry, sunny and breezy — beach season begins.", "hi": "सूखा, धूप और हवा — समुद्र तट का मौसम शुरू।" },
+    { "temp": "21–33 °C", "sunset": "6:10 PM", "en": "Dry and sunny days, cool breezy evenings.", "hi": "सूखे, धूप भरे दिन और ठंडी हवा वाली शामें।" }
+  ],
+  "essentials": {
+    "en": ["Sunscreen and sunglasses", "Flats or sandals for the sand", "A light shawl for the evening breeze", "Mosquito repellent", "Swimwear for the sea dip", "Photo ID for flights and check-in"],
+    "hi": ["सनस्क्रीन और धूप का चश्मा", "रेत के लिए फ़्लैट या सैंडल", "शाम की हवा के लिए हल्की शॉल", "मच्छर भगाने की क्रीम", "समुद्र में नहाने के कपड़े", "उड़ान और होटल के लिए पहचान पत्र"]
+  },
+  "months": {
+    "en": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    "hi": ["जन", "फ़र", "मार्च", "अप्रै", "मई", "जून", "जुल", "अग", "सित", "अक्टू", "नव", "दिस"]
+  },
+  "months_long": {
+    "en": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+    "hi": ["जनवरी", "फ़रवरी", "मार्च", "अप्रैल", "मई", "जून", "जुलाई", "अगस्त", "सितंबर", "अक्टूबर", "नवंबर", "दिसंबर"]
+  },
+  "weekdays": {
+    "en": ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+    "hi": ["रवि", "सोम", "मंगल", "बुध", "गुरु", "शुक्र", "शनि"]
+  },
+  "weekdays_long": {
+    "en": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "hi": ["रविवार", "सोमवार", "मंगलवार", "बुधवार", "गुरुवार", "शुक्रवार", "शनिवार"]
+  },
+  "ui": {
+    "en": { "directions": "Directions", "gcal": "Google Calendar", "ics": "Apple / Outlook", "dress": "Dress code", "venue": "Venue",
+      "on_time": "ON TIME", "boarding": "BOARDING", "landed": "LANDED", "gate": "Gate", "abroad": "that is {time} where you are ({place})",
+      "am": "AM", "pm": "PM", "tz": "IST", "ics_title": "{event} — {bride} & {groom}'s wedding",
+      "ics_details": "{event} at {bride} & {groom}'s wedding. Dress code: {dress}. See you there!",
+      "copied": "Link copied — paste it anywhere", "address_copied": "Address copied", "need_name": "Please write your name first",
+      "pack_title": "{event}: {dress}", "rsvp_events_all": "All events", "none": "—",
+      "arrive_option": "{day}, {date}", "seat": "Next to us", "boarding_label": "Boarding",
+      "board_date_2": "{weekday} · {time} IST", "fav_guest": "Our Favourite Guest", "postmark": "SOUTH GOA · {date} ·", "arrived": "ARRIVED", "landed_msg": "We have landed. Thank you for flying with us!", "boarding_now": "Boarding now — see you at the sunset gate!" },
+    "hi": { "directions": "रास्ता देखें", "gcal": "गूगल कैलेंडर", "ics": "ऐपल / आउटलुक", "dress": "पहनावा", "venue": "स्थान",
+      "on_time": "समय पर", "boarding": "बोर्डिंग", "landed": "पहुँच गए", "gate": "गेट", "abroad": "यानी आपके यहाँ {time} ({place})",
+      "am": "", "pm": "", "tz": "IST", "ics_title": "{event} — {bride} और {groom} की शादी",
+      "ics_details": "{bride} और {groom} की शादी: {event}. पहनावा: {dress}. आपका इंतज़ार रहेगा!",
+      "copied": "लिंक कॉपी हो गया — कहीं भी पेस्ट करें", "address_copied": "पता कॉपी हो गया", "need_name": "कृपया पहले अपना नाम लिखें",
+      "pack_title": "{event}: {dress}", "rsvp_events_all": "सभी कार्यक्रम", "none": "—",
+      "arrive_option": "{day}, {date}", "seat": "हमारे पास", "boarding_label": "बोर्डिंग",
+      "board_date_2": "{weekday} · {time} IST", "fav_guest": "हमारे प्रिय मेहमान", "postmark": "दक्षिण गोवा · {date} ·", "arrived": "आगमन", "landed_msg": "हम पहुँच गए। हमारे साथ उड़ान भरने के लिए धन्यवाद!", "boarding_now": "बोर्डिंग शुरू — सूर्यास्त वाले गेट पर मिलते हैं!" }
+  },
+  "dayparts_hi": { "morning": "सुबह", "afternoon": "दोपहर", "evening": "शाम", "night": "रात", "suffix": "बजे" },
+  "rsvp_yes": {
+    "en": "✈️ Check-in for {bride} & {groom}'s wedding\nName: {name}\nComing: Yes, I'll be there!\nGuests: {count}\nEvents: {events}\nArriving: {arrival}\nFlight / train: {flight}\nMeal: {meal}\nNote: {note}",
+    "hi": "✈️ {bride} और {groom} की शादी के लिए चेक-इन\nनाम: {name}\nआ रहे हैं: हाँ, ज़रूर!\nमेहमान: {count}\nकार्यक्रम: {events}\nपहुँचेंगे: {arrival}\nफ़्लाइट / ट्रेन: {flight}\nखाना: {meal}\nसंदेश: {note}"
+  },
+  "rsvp_no": {
+    "en": "✈️ {bride} & {groom}'s wedding\nName: {name}\nSorry, I can't make it this time. Sending you all my love!\nNote: {note}",
+    "hi": "✈️ {bride} और {groom} की शादी\nनाम: {name}\nमाफ़ कीजिए, इस बार नहीं आ पाऊँगा/पाऊँगी। ढेर सारा प्यार और शुभकामनाएँ!\nसंदेश: {note}"
+  }
+}
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-plane" viewBox="-20 -20 40 40"><path d="M0 -18 L4 -6 L18 2 L18 6 L4 2 L3 12 L8 16 L8 18 L0 16 L-8 18 L-8 16 L-3 12 L-4 2 L-18 6 L-18 2 L-4 -6 Z" fill="currentColor"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><path d="M7 2v2H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7zm-2 7h14v10H5V9zm2 2v2h2v-2H7zm4 0v2h2v-2h-2z" fill="currentColor"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z" fill="currentColor"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="M18 16a3 3 0 0 0-2.4 1.2l-6.7-3.4a3 3 0 0 0 0-1.6l6.7-3.4A3 3 0 1 0 15 7a3 3 0 0 0 .1.8L8.4 11.2a3 3 0 1 0 0 3.6l6.7 3.4A3 3 0 1 0 18 16z" fill="currentColor"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><path d="M9 18V6l11-2v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.5" fill="currentColor"/><circle cx="17.5" cy="16" r="2.5" fill="currentColor"/></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="18" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.1 8.1L20 20M8.1 15.9L20 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><path d="M8 8h11v13H8zM5 3h11v3H7v11H5z" fill="currentColor"/></symbol>
+    <filter id="ink" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3" result="d"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="3" result="m"/>
+      <feColorMatrix in="m" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.5 1.78" result="mask"/>
+      <feComposite in="d" in2="mask" operator="in"/>
+    </filter>
+  </defs>
+</svg>
+
+<!-- top bar: language + music (always on top, also over the boarding pass) -->
+<div class="topbar">
+  <button type="button" class="chip" id="langBtn" aria-label="Switch language" data-hi-label="भाषा बदलें" data-to-hi="हिंदी" data-to-en="English"><span lang="hi">हिंदी</span></button>
+  <button type="button" class="chip round" id="musicBtn" aria-label="Play music" data-hi-label="संगीत चलाएँ" aria-pressed="false">
+    <svg class="ic on"><use href="#i-note"/></svg><svg class="ic off"><use href="#i-mute"/></svg>
+  </button>
+</div>
+
+<!-- ===================== OPENING: the boarding pass ===================== -->
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+  <div class="gate-sky" aria-hidden="true"><img class="gate-clouds" src="assets/art/clouds.svg" alt=""></div>
+  <div class="gate-inner">
+    <p class="gate-kicker" id="gateTitle"><svg class="ic"><use href="#i-plane"/></svg> <span data-hi="आपका बोर्डिंग पास तैयार है">Your boarding pass is ready</span></p>
+    <div class="pass" id="pass">
+      <div class="pass-main" id="passMain"><div class="pass-clip" id="passClip">
+        <div class="pass-head">
+          <span class="airline"><svg class="ic"><use href="#i-plane"/></svg> <span data-hi="फ़ॉरएवर एयरवेज़">Forever Airways</span></span>
+          <span class="pass-type" data-hi="बोर्डिंग पास">Boarding pass</span>
+        </div>
+        <div class="pass-body">
+          <p class="lbl" data-hi="यात्री">Passenger</p>
+          <p class="pax" data-f="guest">Our Favourite Guest</p>
+          <div class="route">
+            <div class="port"><b>HOM</b><span data-hi="घर">Home</span></div>
+            <div class="route-line" aria-hidden="true"><i></i><svg class="ic"><use href="#i-plane"/></svg></div>
+            <div class="port to"><b>GOI</b><span data-hi="गोवा">Goa</span></div>
+          </div>
+          <dl class="pass-grid">
+            <div><dt data-hi="उड़ान">Flight</dt><dd data-f="flight">FW 2027</dd></div>
+            <div><dt data-hi="तारीख़">Date</dt><dd data-f="passDate">20 Dec</dd></div>
+            <div><dt data-hi="बोर्डिंग">Boarding</dt><dd data-f="passTime">5:15 PM</dd></div>
+            <div><dt data-hi="गेट">Gate</dt><dd data-hi="सूर्यास्त">Sunset</dd></div>
+            <div><dt data-hi="सीट">Seat</dt><dd data-hi="हमारे पास">Next to us</dd></div>
+            <div><dt data-hi="क्लास">Class</dt><dd data-hi="परिवार">Family</dd></div>
+          </dl>
+        </div>
+        <div class="boarded-stamp" aria-hidden="true"><span data-hi="बोर्डेड">Boarded</span></div>
+      </div></div>
+      <div class="perf" id="perf" aria-hidden="true">
+        <div class="perf-line"></div>
+        <div class="knob" id="knob"><svg class="ic"><use href="#i-scissors"/></svg></div>
+      </div>
+      <div class="stub-wrap" id="stubWrap">
+        <div class="pass-stub" id="passStub">
+          <div class="stub-row">
+            <div>
+              <p class="lbl" data-hi="उड़ान">Flight</p>
+              <p class="stub-big"><span data-f="flight">FW 2027</span> · GOI</p>
+              <p class="stub-names"><span data-f="bride">Maya</span> &amp; <span data-f="groom">Neil</span></p>
+            </div>
+            <p class="stub-tear hand" data-hi="यहाँ से फाड़ें">tear here</p>
+          </div>
+          <svg class="barcode" id="barcode" viewBox="0 0 300 46" preserveAspectRatio="none" aria-hidden="true"></svg>
+        </div>
+      </div>
+    </div>
+    <p class="tear-hint" id="tearHint" data-hi="बिंदुओं वाली लाइन पर ✂ को खींचें">Drag the ✂ along the dotted line to tear</p>
+    <div class="gate-actions">
+      <button type="button" class="btn coral" id="tearBtn"><svg class="ic"><use href="#i-scissors"/></svg> <span data-hi="यहाँ फाड़ें">Tear here</span></button>
+      <button type="button" class="btn ghost small" id="skipBtn" data-hi="निमंत्रण खोलें">Open invitation</button>
+    </div>
+  </div>
+</div>
+<div class="fly" id="fly" aria-hidden="true"></div>
+
+<main id="main">
+<!-- ===================== HERO ===================== -->
+<header class="hero" id="top">
+  <img class="hero-clouds" src="assets/art/clouds.svg" alt="">
+  <img class="hero-sea" src="assets/art/sea.svg" alt="">
+  <img class="palm palm-l" src="assets/art/palm.svg" alt="">
+  <img class="palm palm-r" src="assets/art/palm.svg" alt="">
+  <div class="hero-text">
+    <p class="kicker mono"><span data-f="flight">FW 2027</span> · <span data-hi="अब बोर्डिंग">Now boarding</span></p>
+    <p class="dear hand" id="dear" hidden data-hi="प्रिय {guest},">Dear <span data-f="guest"></span>,</p>
+    <h1 class="names" tabindex="-1"><span data-f="bride">Maya</span><span class="amp">&amp;</span><span data-f="groom">Neil</span></h1>
+    <p class="sub hand" data-hi="समुद्र किनारे साथ उड़ान भरने जा रहे हैं">are taking off together — by the sea</p>
+    <p class="hero-date mono"><span data-f="dateDots">20 · 12 · 2027</span> · <span data-hi="दक्षिण गोवा">South Goa</span></p>
+  </div>
+  <a class="scroll-cue" href="#board"><span data-hi="नीचे चलिए">Scroll to board</span> <svg class="ic"><use href="#i-plane"/></svg></a>
+</header>
+
+<!-- ===================== GATE 01: departures board (date reveal) + countdown ===================== -->
+<section class="sec sec-night" id="board">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="gate-tag"><span data-hi="गेट">Gate</span> 01</p>
+      <h2 data-hi="प्रस्थान">Departures</h2>
+      <p class="hand note" data-hi="बोर्ड पर टैप करें — हमारी तारीख़ पलटकर आएगी">Tap the board to see when we fly</p>
+    </div>
+    <div class="board" id="dateBoard" role="button" tabindex="0" aria-label="Show the wedding date" data-hi-label="शादी की तारीख़ दिखाएँ">
+      <div class="board-top"><span class="led"><svg class="ic"><use href="#i-plane"/></svg> <span data-hi="प्रस्थान · गोवा">Departures · Goa</span></span><span class="led blink" id="boardPrompt" data-hi="टैप करें">Tap to reveal</span></div>
+      <div class="flaprow big" id="dateRow1"></div>
+      <div class="flaprow mid" id="dateRow2"></div>
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+    </div>
+    <p class="sr-only" aria-live="polite" id="dateSr"></p>
+    <div class="board-after">
+      <p class="date-words" id="dateWords"><span data-f="weddingWeekday">Monday</span>, <span data-f="weddingDate">20 December 2027</span></p>
+      <button type="button" class="btn ghost light small" id="flipBtn"><span data-hi="बोर्ड फिर पलटें">Flip the board again</span></button>
+    </div>
+    <div class="countdown" id="countdown">
+      <p class="cd-title" id="cdTitle" data-hi="बोर्डिंग में {cdDays} दिन बाक़ी">Boarding in <span data-f="cdDays">0</span> days</p>
+      <div class="cd-cells" aria-hidden="true">
+        <div class="cd-unit"><div class="flaprow small" id="cdD"></div><span data-hi="दिन">days</span></div>
+        <div class="cd-unit"><div class="flaprow small" id="cdH"></div><span data-hi="घंटे">hrs</span></div>
+        <div class="cd-unit"><div class="flaprow small" id="cdM"></div><span data-hi="मिनट">min</span></div>
+        <div class="cd-unit"><div class="flaprow small" id="cdS"></div><span data-hi="सेकंड">sec</span></div>
+      </div>
+      <p class="cd-done" id="cdDone" hidden></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GATE 02: formal invitation (airmail letter) ===================== -->
+<section class="sec sec-sand" id="invite">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="gate-tag"><span data-hi="गेट">Gate</span> 02</p>
+      <h2 data-hi="निमंत्रण">The invitation</h2>
+    </div>
+    <article class="letter">
+      <div class="letter-stamp" aria-hidden="true"><img src="assets/art/palm.svg" alt=""></div>
+      <svg class="postmark" viewBox="0 0 120 120" aria-hidden="true">
+        <circle cx="60" cy="60" r="52" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="60" cy="60" r="38" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path id="pmArc" d="M60 60 m-45 0 a45 45 0 1 1 90 0 a45 45 0 1 1 -90 0" fill="none"/>
+        <text font-size="11.5" font-family="IBM Plex Mono, monospace" fill="currentColor" letter-spacing="2"><textPath href="#pmArc" data-f="postmark">SOUTH GOA · 20 DEC 2027 ·</textPath></text>
+        <g transform="translate(60 60) rotate(45) scale(.9)"><use href="#i-plane" x="-20" y="-20" width="40" height="40"/></g>
+      </svg>
+      <p class="par-avion mono" data-hi="हवाई डाक · बाय एयरमेल">Par avion · By airmail</p>
+      <p class="blessing" lang="hi">॥ श्री गणेशाय नमः ॥</p>
+      <p class="bless-en" data-hi="ईश्वर की कृपा और बड़ों के आशीर्वाद से">With God's grace and the blessings of our elders</p>
+      <p class="elders" data-hi="स्व. श्री हरीश कपूर एवं श्रीमती कमला कपूर<br>श्रीमती लूसी फ़र्नांडिस">Late Shri Harish Kapoor &amp; Smt. Kamla Kapoor<br>Mrs. Lucy Fernandes</p>
+      <div class="families">
+        <div>
+          <p class="fam-lbl mono" data-hi="वधू पक्ष">Bride's family</p>
+          <p class="fam" data-hi="श्री रोहन एवं श्रीमती क्लारा फ़र्नांडिस">Mr. Rohan &amp; Mrs. Clara Fernandes</p>
+          <p class="fam-place" data-hi="पणजी, गोवा">Panaji, Goa</p>
+        </div>
+        <span class="fam-amp" aria-hidden="true">&amp;</span>
+        <div>
+          <p class="fam-lbl mono" data-hi="वर पक्ष">Groom's family</p>
+          <p class="fam" data-hi="श्री सुनील एवं श्रीमती अनीता कपूर">Mr. Sunil &amp; Mrs. Anita Kapoor</p>
+          <p class="fam-place" data-hi="नई दिल्ली">New Delhi</p>
+        </div>
+      </div>
+      <p class="request" data-hi="सप्रेम आमंत्रित करते हैं — अपने बच्चों के विवाह में">request the pleasure of your company at the wedding of their children</p>
+      <p class="letter-names"><span data-f="bride">Maya</span> <span class="amp">&amp;</span> <span data-f="groom">Neil</span></p>
+      <p class="letter-when"><span data-f="weddingWeekday">Monday</span>, <span data-f="weddingDate">20 December 2027</span><br><span data-hi="सूर्यास्त पर फेरे,">Pheras at sunset,</span> <span data-f="weddingTime">5:15 PM IST</span></p>
+      <p class="letter-where" data-hi="कोरल कोव बीच रिज़ॉर्ट, दक्षिण गोवा">Coral Cove Beach Resort, South Goa</p>
+      <p class="letter-sign hand" data-hi="आपके आने से ही हमारी यात्रा पूरी होगी।">Our journey is complete only with you there.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ===================== GATE 03: itinerary (event board + luggage tags) ===================== -->
+<section class="sec sec-foam" id="itinerary">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="gate-tag"><span data-hi="गेट">Gate</span> 03</p>
+      <h2 data-hi="यात्रा कार्यक्रम">Itinerary</h2>
+      <p class="hand note" data-hi="पाँच उड़ानें, एक मंज़िल">Five flights, one destination</p>
+    </div>
+    <div class="board board-list" id="eventBoard">
+      <div class="board-top"><span class="led" data-hi="तारीख़">Date</span><span class="led" data-hi="उड़ान">Flight</span><span class="led" data-hi="स्थिति">Status</span></div>
+      <div id="eventRows"></div>
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+    </div>
+    <div class="tags" id="tags"></div>
+    <p class="center"><button type="button" class="btn teal" id="icsAll"><svg class="ic"><use href="#i-cal"/></svg> <span data-hi="सभी कार्यक्रम कैलेंडर में जोड़ें">Add all events to my calendar</span></button></p>
+  </div>
+</section>
+
+<!-- ===================== GATE 04: passport stamps (love story) ===================== -->
+<section class="sec sec-sand" id="story">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="gate-tag"><span data-hi="गेट">Gate</span> 04</p>
+      <h2 data-hi="पासपोर्ट की मुहरें">Passport stamps</h2>
+      <p class="hand note" data-hi="हमारी कहानी, एक-एक मुहर में">Our story, one stamp at a time</p>
+    </div>
+    <div class="passport">
+      <p class="passport-head mono"><span data-hi="पासपोर्ट · वीज़ा पृष्ठ">Passport · Visa pages</span><span><span data-f="B">M</span> &amp; <span data-f="G">N</span></span></p>
+      <ol class="stamps" id="stamps"></ol>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GATE 05: travel guide ===================== -->
+<section class="sec sec-white" id="travel">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="gate-tag"><span data-hi="गेट">Gate</span> 05</p>
+      <h2 data-hi="यात्रा गाइड">Travel guide</h2>
+      <p class="hand note" data-hi="गोवा पहुँचना, ठहरना, और क्या साथ लाएँ">Getting to Goa, staying, and what to pack</p>
+    </div>
+    <div class="guide">
+      <article class="card">
+        <h3 data-hi="गोवा कैसे पहुँचें">Getting there</h3>
+        <ul class="ticks">
+          <li><b data-hi="हवाई जहाज़ से:">By air:</b> <span data-hi="डाबोलिम एयरपोर्ट (GOI) रिज़ॉर्ट से लगभग 25 किमी दूर है, मोपा का मनोहर अंतरराष्ट्रीय एयरपोर्ट (GOX) लगभग 85 किमी। दिसंबर में भीड़ रहती है — टिकट जल्दी बुक करें।">Dabolim Airport (GOI) is about 25 km from the resort; Manohar International Airport at Mopa (GOX) about 85 km. December is busy — book early.</span></li>
+          <li><b data-hi="ट्रेन से:">By train:</b> <span data-hi="सबसे नज़दीकी बड़ा स्टेशन मडगाँव (MAO) है, लगभग 18 किमी। मुंबई, पुणे और बेंगलुरु से कोंकण रेलवे की ट्रेनें आती हैं।">Madgaon (MAO) is the nearest big station, about 18 km away. Konkan Railway trains come from Mumbai, Pune and Bengaluru.</span></li>
+          <li><b data-hi="पिकअप:">Transfers:</b> <span data-hi="हमारी शटल {arrive1} और {arrive2} को डाबोलिम और मडगाँव से मेहमानों को लेगी। चेक-इन में अपना फ़्लाइट या ट्रेन नंबर भेज दीजिए।">Our shuttle picks up guests at Dabolim and Madgaon on <span data-f="arrive1">17 December</span> and <span data-f="arrive2">18 December</span>. Send your flight or train number with your check-in.</span></li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3 data-hi="कहाँ ठहरें">Where to stay</h3>
+        <ul class="ticks">
+          <li><b data-hi="कोरल कोव बीच रिज़ॉर्ट">Coral Cove Beach Resort</b> — <span data-hi="परिवार के लिए कमरे रखे गए हैं; चेक-इन में बताइए।">rooms are held for family; tell us in your check-in.</span></li>
+          <li><b data-hi="सी ब्रीज़ कॉटेज">Sea Breeze Cottages</b> — <span data-hi="पैदल 5 मिनट, सादा और खुशनुमा।">5 minutes' walk, simple and cheerful.</span></li>
+          <li><b data-hi="पाम रो होमस्टे">Palm Row Homestay</b> — <span data-hi="गोवा का घर का खाना, गाड़ी से 10 मिनट।">Goan home cooking, 10 minutes by car.</span></li>
+        </ul>
+      </article>
+      <article class="card weather">
+        <h3><span data-hi="मौसम —">Weather in</span> <span data-f="weatherMonth">December</span></h3>
+        <p class="wx"><b class="wx-temp" data-f="wxTemp">21–33 °C</b><span class="wx-sun"><span data-hi="सूर्यास्त लगभग">Sunset around</span> <b data-f="wxSunset">6:10 PM</b></span></p>
+        <p data-f="wxText">Dry and sunny days, cool breezy evenings.</p>
+      </article>
+      <article class="card pack">
+        <h3 data-hi="क्या पैक करें">What to pack</h3>
+        <p class="small-note" data-hi="टिक करते जाइए — यह सूची आपके फ़ोन में याद रहती है।">Tick as you go — this list is remembered on your phone.</p>
+        <ul class="checklist" id="packList"></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GATE 06: venue ===================== -->
+<section class="sec sec-foam" id="venue">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="gate-tag"><span data-hi="गेट">Gate</span> 06</p>
+      <h2 data-hi="मंज़िल">Destination</h2>
+    </div>
+    <div class="venue">
+      <div class="map" aria-hidden="true">
+        <img src="assets/art/map.svg" alt="">
+        <span class="map-lbl sea" data-hi="अरब सागर">Arabian Sea</span>
+        <span class="map-lbl air"><svg class="ic"><use href="#i-plane"/></svg> <span data-hi="डाबोलिम की ओर">to Dabolim</span></span>
+        <span class="map-lbl rail" data-hi="मडगाँव की ओर →">to Madgaon →</span>
+        <span class="map-pin"><svg class="ic"><use href="#i-pin"/></svg></span>
+        <span class="map-lbl here" data-hi="हम यहाँ हैं">We are here</span>
+      </div>
+      <div class="venue-text">
+        <h3 data-hi="कोरल कोव बीच रिज़ॉर्ट">Coral Cove Beach Resort</h3>
+        
+        <p id="venueAddr" data-hi="कोरल कोव बीच रिज़ॉर्ट, समुद्र तट रोड, दक्षिण गोवा">Coral Cove Beach Resort, Beach Road, South Goa</p>
+        <div class="row-btns">
+          <a class="btn teal" id="venueMap" target="_blank" rel="noopener"><svg class="ic"><use href="#i-pin"/></svg> <span data-hi="गूगल मैप में खोलें">Open in Google Maps</span></a>
+          <button type="button" class="btn ghost" id="copyAddr"><svg class="ic"><use href="#i-copy"/></svg> <span data-hi="पता कॉपी करें">Copy address</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GATE 07: good to know + ground crew ===================== -->
+<section class="sec sec-sand" id="know">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="gate-tag"><span data-hi="गेट">Gate</span> 07</p>
+      <h2 data-hi="ज़रूरी बातें">Good to know</h2>
+    </div>
+    <div class="know">
+      <div class="know-item"><span class="tagnum mono">01</span><h3 data-hi="रेत के लायक जूते">Sand-friendly shoes</h3><p data-hi="ज़्यादातर कार्यक्रम रेत या लॉन पर हैं। फ़्लैट, सैंडल या कोल्हापुरी सबसे अच्छे — ऊँची एड़ी घर पर छोड़ दीजिए।">Most events are on sand or lawn. Flats, sandals or kolhapuris are perfect — leave the stilettos at home.</p></div>
+      <div class="know-item"><span class="tagnum mono">02</span><h3 data-hi="धूप और समुद्र">Sun &amp; sea</h3><p data-hi="हल्दी के लिए सनस्क्रीन और चश्मा रखें। सिर्फ़ झंडों के बीच तैरें; लाइफ़गार्ड शाम 6 बजे तक रहता है।">Bring sunscreen and sunglasses for the Haldi. Swim only between the flags; the lifeguard is on duty till 6 PM.</p></div>
+      <div class="know-item"><span class="tagnum mono">03</span><h3 data-hi="नन्हे यात्री">Little travellers</h3><p data-hi="बच्चों का दिल से स्वागत है। हर कार्यक्रम में देखभाल के साथ खेलने का कोना रहेगा।">Kids are very welcome. Every event has a play corner with a nanny.</p></div>
+      <div class="know-item"><span class="tagnum mono">04</span><h3 data-hi="उपहार">Gifts</h3><p data-hi="आपका आना ही हमारा उपहार है। आशीर्वाद ही काफ़ी है।">Your presence is our gift. Your blessings are all we need.</p></div>
+      <div class="know-item live" id="liveCard" hidden><span class="tagnum mono">05</span><h3 data-hi="जो नहीं आ पा रहे उनके लिए लाइव">Live for those who can't fly</h3><p data-hi="फेरे लाइव देखिए, जहाँ भी हों।">Watch the pheras live, wherever you are.</p><a class="btn coral small" id="liveBtn" target="_blank" rel="noopener" data-hi="लाइव देखें">Watch live</a></div>
+    </div>
+    <h3 class="crew-title" data-hi="ग्राउंड क्रू — मदद के लिए कॉल करें">Ground crew — call us for help</h3>
+    <div class="crew">
+      <a class="crew-card" href="tel:+919714257330"><svg class="ic"><use href="#i-phone"/></svg><span><b data-hi="क्लारा फ़र्नांडिस">Clara Fernandes</b><small data-hi="वधू की माँ">Bride's mother</small><small class="mono">+91 97142 57330</small></span></a>
+      <a class="crew-card" href="tel:+919714257330"><svg class="ic"><use href="#i-phone"/></svg><span><b data-hi="सुनील कपूर">Sunil Kapoor</b><small data-hi="वर के पिता">Groom's father</small><small class="mono">+91 97142 57330</small></span></a>
+      <a class="crew-card" href="tel:+919714257330"><svg class="ic"><use href="#i-phone"/></svg><span><b data-hi="कबीर (चचेरा भाई)">Kabir (cousin)</b><small data-hi="यात्रा और ठहरने में मदद">Travel &amp; stay help</small><small class="mono">+91 97142 57330</small></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GATE 08: check-in (RSVP on WhatsApp) ===================== -->
+<section class="sec sec-coral" id="rsvp">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="gate-tag"><span data-hi="गेट">Gate</span> 08</p>
+      <h2 data-hi="चेक-इन">Check-in</h2>
+      <p class="hand note" data-hi="बताइए आप आ रहे हैं — एक टैप में WhatsApp पर">Tell us you're coming — one tap, on WhatsApp</p>
+    </div>
+    <form class="checkin" id="rsvpForm" novalidate>
+      <div class="checkin-head"><span><svg class="ic"><use href="#i-plane"/></svg> <span data-hi="फ़ॉरएवर एयरवेज़ · चेक-इन">Forever Airways · Check-in</span></span><span class="mono" data-f="flight">FW 2027</span></div>
+      <label class="field"><span data-hi="यात्री का नाम">Passenger name</span>
+        <input type="text" id="rName" name="name" autocomplete="name" maxlength="60" placeholder="Your name" data-hi-ph="आपका नाम" required></label>
+      <fieldset class="field toggle">
+        <legend data-hi="क्या आप हमारे साथ उड़ेंगे?">Will you fly with us?</legend>
+        <label><input type="radio" name="coming" value="yes" checked><span data-hi="हाँ, ज़रूर आऊँगा/आऊँगी!">Yes, I'll be there!</span></label>
+        <label><input type="radio" name="coming" value="no"><span data-hi="माफ़ कीजिए, नहीं आ पाऊँगा/पाऊँगी">Sorry, can't make it</span></label>
+      </fieldset>
+      <div class="yes-only">
+        <div class="field"><span id="countLbl" data-hi="कितने यात्री (आपको मिलाकर)">Passengers (including you)</span>
+          <div class="stepper" role="group" aria-labelledby="countLbl">
+            <button type="button" class="step" data-step="-1" aria-label="One less" data-hi-label="एक कम">−</button>
+            <output id="rCount" aria-live="polite">1</output>
+            <button type="button" class="step" data-step="1" aria-label="One more" data-hi-label="एक और">+</button>
+          </div>
+        </div>
+        <fieldset class="field"><legend data-hi="किन कार्यक्रमों में आएँगे?">Which flights are you taking?</legend><div class="ev-checks" id="rEvents"></div></fieldset>
+        <label class="field"><span data-hi="गोवा कब पहुँचेंगे?">Arriving in Goa on</span><select id="rArrive"></select></label>
+        <label class="field"><span data-hi="फ़्लाइट / ट्रेन नंबर (अगर पता हो)">Flight / train number (if you know it)</span>
+          <input type="text" id="rFlight" maxlength="40" placeholder="e.g. 6E 123" data-hi-ph="जैसे 6E 123"></label>
+        <label class="field"><span data-hi="खाने की पसंद">Meal preference</span>
+          <select id="rMeal">
+            <option value="veg" data-hi="शाकाहारी">Vegetarian</option>
+            <option value="jain" data-hi="जैन">Jain</option>
+            <option value="nonveg" data-hi="मांसाहारी">Non-vegetarian</option>
+            <option value="vegan" data-hi="वीगन">Vegan</option>
+            <option value="any" data-hi="कुछ भी चलेगा">No preference</option>
+          </select></label>
+      </div>
+      <label class="field"><span data-hi="दूल्हा-दुल्हन के लिए संदेश (चाहें तो)">A note for the couple (optional)</span>
+        <textarea id="rNote" rows="2" maxlength="300" placeholder="Send your love…" data-hi-ph="अपना प्यार भेजिए…"></textarea></label>
+      <p class="form-err" id="rErr" role="alert" hidden></p>
+      <button type="submit" class="btn coral big"><svg class="ic"><use href="#i-check"/></svg> <span data-hi="WhatsApp पर चेक-इन करें">Check in on WhatsApp</span></button>
+      <p class="privacy" data-hi="आपका जवाब सिर्फ़ परिवार के WhatsApp पर जाता है। यह पेज कुछ भी सेव नहीं करता।">Your reply goes only to the family's WhatsApp. This page stores nothing.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="mono-stamp" aria-hidden="true"><span data-f="B">M</span><svg class="ic"><use href="#i-plane"/></svg><span data-f="G">N</span></div>
+    <p class="foot-names"><span data-f="bride">Maya</span> &amp; <span data-f="groom">Neil</span></p>
+    <p class="mono"><span data-f="dateDots">20 · 12 · 2027</span> · <span data-hi="दक्षिण गोवा">South Goa</span></p>
+    <p class="hashtag" data-f="hashtag">#MayaAndNeilTakeOff</p>
+    <div class="row-btns center">
+      <button type="button" class="btn coral" id="shareBtn"><svg class="ic"><use href="#i-share"/></svg> <span data-hi="निमंत्रण शेयर करें">Share the invitation</span></button>
+      <a class="btn ghost light" href="#top" data-hi="ऊपर जाएँ ↑">Back to the top ↑</a>
+    </div>
+    <p class="credit" data-hi="हमारे साथ उड़ने के लिए धन्यवाद">Thank you for flying with us</p>
+  </div>
+</footer>
+
+<!-- thank-you after check-in -->
+<div class="thanks" id="thanks" hidden role="dialog" aria-modal="true" aria-labelledby="thanksTitle">
+  <div class="confetti" id="confetti" aria-hidden="true"></div>
+  <div class="thanks-card">
+    <div class="ci-stamp" id="ciStamp"><span class="yes-t" data-hi="चेक-इन हो गया">Checked in</span><span class="no-t" data-hi="धन्यवाद">Thank you</span></div>
+    <h3 id="thanksTitle"><span class="yes-t" data-hi="चेक-इन हो गया, {rsvpName}!">You're checked in, <span data-f="rsvpName"></span>!</span><span class="no-t" data-hi="हम आपको याद करेंगे, {rsvpName}।">We'll miss you, <span data-f="rsvpName"></span>.</span></h3>
+    <p class="yes-t" data-hi="आपकी सीट “हमारे पास” पक्की है। सूर्यास्त वाले गेट पर मिलते हैं — {bride} और {groom}">Your seat “Next to us” is confirmed. See you at the sunset gate — <span data-f="bride">Maya</span> &amp; <span data-f="groom">Neil</span></p>
+    <p class="no-t" data-hi="बताने के लिए धन्यवाद। हम गोवा से आपको ढेर सारा प्यार भेजेंगे — {bride} और {groom}">Thank you for telling us. We'll send you lots of love from Goa — <span data-f="bride">Maya</span> &amp; <span data-f="groom">Neil</span></p>
+    <p class="small-note" data-hi="WhatsApp नहीं खुला? नीचे का बटन दबाइए।">WhatsApp didn't open? Tap the button below.</p>
+    <div class="row-btns center">
+      <a class="btn teal" id="waAgain" target="_blank" rel="noopener" data-hi="WhatsApp फिर खोलें">Open WhatsApp again</a>
+      <button type="button" class="btn ghost" id="thanksClose" data-hi="निमंत्रण पर लौटें">Back to the invitation</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

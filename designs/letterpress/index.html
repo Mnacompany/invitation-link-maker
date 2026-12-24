@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><script src="./wedding-link.config.js"></script><script src="./wedding-link.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wedding Invitation</title>
+<meta name="description" content="We are getting married in New Delhi. Press the card to open your invitation.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#232428">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wedding Invitation">
+<meta property="og:description" content="New Delhi. Press the card to print your invitation.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&amp;family=Italiana&amp;family=Manrope:wght@300..600&amp;family=Noto+Sans+Devanagari:wght@300..600&amp;family=Noto+Serif+Devanagari:wght@400..600&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<div class="topbar">
+  <button class="tb" id="langBtn" type="button" lang="hi" aria-label="हिंदी में पढ़ें" data-hi-aria-label="Read in English" data-hi="English">हिंदी</button>
+  <button class="tb tb-music" id="musicBtn" type="button" hidden aria-pressed="true" aria-label="Music on or off" data-hi-aria-label="संगीत चालू या बंद">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/><path class="slash" d="M4 4l16 16"/></svg>
+  </button>
+</div>
+
+<main>
+<!-- ============ OPENING: the letterpress bed ============ -->
+<section class="press" id="top">
+  <div class="stage" id="stage">
+    <div class="card-wrap" id="cardWrap">
+      <div class="platen" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="card-shadow" aria-hidden="true"></div>
+      <div class="card paper" id="card" role="button" tabindex="0" aria-label="Press and hold the card to print your invitation" data-hi-aria-label="निमंत्रण छापने के लिए कार्ड को दबाकर रखें">
+        <div class="impress" id="impress">
+          <div class="mono-wrap"><img class="wreath" src="assets/art/wreath.svg" alt=""><div class="mono"><span class="foil" data-x>{b}</span><i class="foil-line"></i><span class="foil" data-x>{g}</span></div></div>
+          <p class="kicker deboss" data-hi="अपने परिवारों के आशीर्वाद के साथ">Together with their families</p>
+          <h1 class="names"><span class="foil fn" data-x>{brideFull}</span><span class="amp foil">&amp;</span><span class="foil fn" data-x>{groomFull}</span></h1>
+          <p class="inv ink" data-hi="आपको अपने विवाह समारोह में सादर आमंत्रित करते हैं">invite you to celebrate their wedding</p>
+          <p class="city ink" data-x>{city}</p>
+          <p class="for foil rose" id="forLine" data-hi="विशेष रूप से {to} के लिए">Printed for {to}</p>
+        </div>
+      </div>
+      <i class="gauge g1" aria-hidden="true"></i><i class="gauge g2" aria-hidden="true"></i><i class="gauge g3" aria-hidden="true"></i>
+      <div class="film" id="film" aria-hidden="true"></div>
+      <div class="die-shadow" id="dieShadow" aria-hidden="true"></div>
+      <div class="die" id="die" aria-hidden="true">
+        <div class="die-face"><div class="rev">
+          <div class="dmono"><span data-x>{b}</span><i></i><span data-x>{g}</span></div>
+          <p class="dn" data-x>{brideFull}</p><p class="dn damp">&amp;</p><p class="dn" data-x>{groomFull}</p>
+        </div></div>
+      </div>
+      <div class="ring" aria-hidden="true"></div>
+    </div>
+    <div class="hint" id="hint">
+      <p class="dear" id="dear" data-hi="प्रिय {to},">Dear {to},</p>
+      <p class="hint-1" data-hi="कार्ड को दबाकर रखें">Press &amp; hold the card</p>
+      <p class="hint-2" data-hi="प्रेस आपका निमंत्रण छाप देगा">the press will print your invitation</p>
+      <button class="skip" id="skip" type="button" data-hi="निमंत्रण खोलें">Open invitation</button>
+    </div>
+    <a class="cue" id="cue" href="#date"><span data-hi="आगे देखें">Scroll</span><i aria-hidden="true"></i></a>
+  </div>
+</section>
+
+<!-- ============ DATE: clear foil that shows only in the light ============ -->
+<section class="sec" id="date">
+  <div class="sheet paper reveal">
+    <p class="eyebrow" data-hi="शुभ तिथि">Save the date</p>
+    <h2 class="h2" data-hi="पारदर्शी फ़ॉइल में छपी तारीख़">Pressed in clear foil</h2>
+    <p class="note only-touch" data-hi="फ़ोन को धीरे-से दाएँ-बाएँ झुकाएँ — या कार्ड पर उँगली फेरें — रोशनी फ़ॉइल पर पड़ते ही तारीख़ दिखेगी">Tilt your phone slowly — or slide a finger over the card — and the date appears where the light hits the foil</p>
+    <p class="note only-mouse" data-hi="माउस को कार्ड पर घुमाएँ — रोशनी फ़ॉइल पर पड़ते ही तारीख़ दिखेगी">Move your mouse across the card — the date appears where the light hits the foil</p>
+    <div class="clear" id="clear">
+      <div class="cl cl-deb" aria-hidden="true"></div>
+      <div class="cl cl-lit" aria-hidden="true"></div>
+      <div class="cl cl-set" id="clSet"></div>
+      <div class="glint" aria-hidden="true"></div>
+    </div>
+    <div class="btns center">
+      <button class="btn ghost" id="tiltBtn" type="button" hidden data-hi="झुकाकर रोशनी पकड़ें">Tilt to catch the light</button>
+      <button class="btn ghost" id="showDate" type="button" data-hi="तारीख़ दिखाएँ">Show the date</button>
+    </div>
+    <p class="after" data-hi="आपकी उपस्थिति हमारे लिए सबसे बड़ा आशीर्वाद होगी।">Your presence would mean the world to us.</p>
+  </div>
+
+  <div class="sheet paper countdown reveal">
+    <p class="eyebrow" data-hi="फेरों तक">Counting down to the pheras</p>
+    <div class="cd" id="cd" aria-live="off">
+      <div><b id="cdD">0</b><span data-hi="दिन">Days</span></div>
+      <div><b id="cdH">0</b><span data-hi="घंटे">Hours</span></div>
+      <div><b id="cdM">0</b><span data-hi="मिनट">Minutes</span></div>
+      <div><b id="cdS">0</b><span data-hi="सेकंड">Seconds</span></div>
+    </div>
+    <p class="cd-done" id="cdDone" hidden data-hi="उत्सव शुरू हो चुका है — साथ होने के लिए धन्यवाद">The celebrations have begun — thank you for being with us</p>
+  </div>
+</section>
+
+<!-- ============ THE INVITATION CARD ============ -->
+<section class="sec" id="invite">
+  <div class="deckle-wrap reveal"><div class="formal paper deckled">
+    <p class="bless">॥ श्री गणेशाय नमः ॥</p>
+    <img class="sprig" src="assets/art/sprig.svg" alt="">
+    <div class="fam">
+      <p class="caps-sm" data-hi="आशीर्वाद">With the blessings of</p>
+      <p class="elders" data-hi="श्रीमती शांति एवं स्व. श्री ओम प्रकाश कपूर">Smt. Shanti &amp; Late Shri Om Prakash Kapoor</p>
+      <p class="elders" data-hi="श्रीमती सुधा एवं श्री हरीश मल्होत्रा">Smt. Sudha &amp; Shri Harish Malhotra</p>
+    </div>
+    <p class="parents fam" data-hi="श्रीमती मीरा एवं श्री राजीव कपूर">Mrs. Meera &amp; Mr. Rajiv Kapoor</p>
+    <p class="line fam" data-hi="अपनी सुपुत्री के शुभ विवाह में आपको सादर आमंत्रित करते हैं">request the honour of your presence at the marriage of their daughter</p>
+    <p class="line fam-alt" data-hi="अपने परिवारों के आशीर्वाद के साथ हम आपको अपने शुभ विवाह में सादर आमंत्रित करते हैं">Together with their families, we request the honour of your presence at the wedding of</p>
+    <p class="fname foil" data-x>{bride}</p>
+    <p class="with" data-hi="संग">with</p>
+    <p class="fname foil" data-x>{groom}</p>
+    <p class="line fam" data-hi="सुपुत्र श्रीमती कविता एवं श्री संजय मल्होत्रा">son of Mrs. Kavita &amp; Mr. Sanjay Malhotra</p>
+    <span class="rule" aria-hidden="true"></span>
+    <p class="when" data-x>{weekday}, {date}</p>
+    <p class="when2" data-hi="{time} (भारतीय समय)">at {time} IST</p>
+    <p class="where" data-x>{venue}, {city}</p>
+    <p class="caps-sm" data-hi="तत्पश्चात् प्रीतिभोज">Dinner to follow</p>
+    <div class="compl fam">
+      <p class="caps-sm" data-hi="स्वागतकर्ता">With best compliments from</p>
+      <p class="small" data-hi="रोहन, इशिता एवं समस्त कपूर व मल्होत्रा परिवार">Rohan, Ishita &amp; the Kapoor and Malhotra families</p>
+    </div>
+  </div></div>
+</section>
+
+<!-- ============ STORY: three chapters ============ -->
+<section class="sec" id="story">
+  <div class="sheet paper reveal">
+    <p class="eyebrow" data-hi="हमारी कहानी">Our story</p>
+    <h2 class="h2" data-hi="तीन अध्यायों में">In three chapters</h2>
+    <ol class="chapters">
+      <li><span class="num" aria-hidden="true">01</span><div><h3 data-hi="पहली मुलाक़ात">The first hello</h3><p data-hi="2019 का एक बरसाती शनिवार, दिल्ली की एक किताबों की दुकान, और एक ही आख़िरी किताब की ओर बढ़े दो हाथ।">A rainy Saturday in 2019, a Delhi bookshop, and two people reaching for the same last copy.</p></div></li>
+      <li><span class="num" aria-hidden="true">02</span><div><h3 data-hi="दूरियों के बीच चिट्ठियाँ">Letters across time zones</h3><p data-hi="दिल्ली और लंदन के बीच दो साल — वॉइस नोट्स, हाथ से लिखी चिट्ठियाँ और देर रात तक चलती बातें।">Two years between Delhi and London, held together by voice notes, handwritten letters and far too many late-night calls.</p></div></li>
+      <li><span class="num" aria-hidden="true">03</span><div><h3 data-hi="वह सवाल">The question</h3><p data-hi="सर्दियों की एक शांत सुबह, हाथ से छपा एक कार्ड जिस पर लिखा था ‘क्या तुम…?’ — और पूरा पढ़ने से पहले ही ‘हाँ’।">A quiet winter morning, a hand-pressed card that read ‘Will you…?’ — and a yes before it was fully read.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ EVENTS ============ -->
+<section class="sec" id="events">
+  <div class="sheet paper wide reveal">
+    <p class="eyebrow" data-hi="उत्सव">The celebrations</p>
+    <h2 class="h2" data-hi="कार्यक्रम">Order of events</h2>
+    <img class="euc" src="assets/art/eucalyptus.svg" alt="">
+    <ol class="timeline" id="timeline"></ol>
+  </div>
+</section>
+
+<!-- ============ VENUE ============ -->
+<section class="sec" id="venue">
+  <div class="sheet paper wide reveal">
+    <p class="eyebrow" data-hi="स्थल">The venue</p>
+    <h2 class="h2" data-x>{venue}</h2>
+    <p class="addr" data-x>{address}</p>
+    <div class="map">
+      <img src="assets/art/map.svg" alt="A fine-line drawing of the roads around the venue" data-hi-alt="स्थल के आसपास की सड़कों का रेखाचित्र">
+      <span class="ml ml-venue" data-x>{venue}</span>
+      <span class="ml ml-metro" data-hi="मेट्रो · 8 मिनट">Metro · 8 min</span>
+      <span class="ml ml-air" data-hi="← हवाई अड्डा · 35 मिनट">← Airport · 35 min</span>
+      <span class="ml ml-park" data-hi="बाग़">Garden</span>
+      <span class="ml ml-lake" data-hi="झील">Lake</span>
+      <span class="ml ml-parking" data-hi="अतिथि पार्किंग">Guest parking</span>
+      <span class="ml ml-n" aria-hidden="true">N</span>
+    </div>
+    <p class="small muted" data-hi="रेखाचित्र केवल अंदाज़े के लिए है — सही रास्ते के लिए गूगल मैप्स खोलें।">The drawing is only a guide — open Google Maps for the exact route.</p>
+    <div class="btns center">
+      <a class="btn solid" id="mapBtn" href="#" target="_blank" rel="noopener" data-hi="गूगल मैप्स में खोलें">Open in Google Maps</a>
+      <button class="btn ghost" id="copyAddr" type="button" data-hi="पता कॉपी करें">Copy address</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NOTES FOR GUESTS ============ -->
+<section class="sec" id="notes">
+  <div class="sheet paper wide reveal">
+    <p class="eyebrow" data-hi="अतिथियों के लिए">For our guests</p>
+    <h2 class="h2" data-hi="कुछ ज़रूरी बातें">Notes for guests</h2>
+    <div class="notes">
+      <article class="nt nt-dress"><h3 data-hi="पोशाक">Dress code</h3><p data-hi="हर दिन का अपना रंग है — कपड़े के ये नमूने देखें।">Each day has its own palette — here are the fabric swatches.</p><ul class="swl" id="swatchList"></ul></article>
+      <article class="nt"><h3 data-hi="ठहरना">Stay</h3><p data-hi="बाहर से आने वाले अतिथियों के लिए वेन्यू की गेस्ट विंग में कमरे आरक्षित हैं। बुकिंग करते समय विवाह का नाम बताएँ।">Rooms are held for out-of-town guests in the venue's guest wing. Mention the wedding when you call the stay desk.</p></article>
+      <article class="nt"><h3 data-hi="यात्रा और मौसम">Travel &amp; weather</h3><p data-hi="दिल्ली हवाई अड्डा लगभग 35 मिनट दूर है; बताने पर गाड़ी लेने आएगी। <span class='fam'>फ़रवरी की शामें ठंडी होती हैं (8–14 °C) — शॉल साथ रखें।</span>">Delhi airport is about 35 minutes away; a car can meet your flight on request. <span class="fam">February evenings are cool (8–14 °C) — bring a shawl.</span></p></article>
+      <article class="nt"><h3 data-hi="उपहार">Gifts</h3><p data-hi="आपकी उपस्थिति ही हमारा उपहार है। आशीर्वाद के रूप में हाथ से लिखा एक संदेश हमें सबसे प्रिय होगा।">Your presence is the gift. If you wish to bless us, a handwritten note will mean the most.</p></article>
+    </div>
+    <h3 class="h3" data-hi="कोई प्रश्न? हमें फ़ोन करें">Questions? Call us</h3>
+    <ul class="contacts" id="contacts"></ul>
+  </div>
+</section>
+
+<!-- ============ RSVP: a reply card (opens WhatsApp only) ============ -->
+<section class="sec" id="rsvp">
+  <div class="deckle-wrap reveal"><form class="reply paper deckled" id="rsvpForm" novalidate>
+    <p class="eyebrow">R · S · V · P</p>
+    <h2 class="h2" data-hi="कृपया उत्तर दें">Kindly reply</h2>
+    <p class="by" data-hi="{rsvpBy} तक">by {rsvpBy}</p>
+    <label class="fld"><span data-hi="आपका नाम">Your name</span><input id="rName" type="text" autocomplete="name" maxlength="80" placeholder="e.g. Sharma Family" data-hi-placeholder="जैसे शर्मा परिवार"></label>
+    <div class="choice" role="radiogroup">
+      <label><input type="radio" name="att" value="yes" checked><i class="box" aria-hidden="true"></i><span data-hi="सहर्ष स्वीकार">Joyfully accepts</span></label>
+      <label><input type="radio" name="att" value="no"><i class="box" aria-hidden="true"></i><span data-hi="खेद सहित अस्वीकार">Regretfully declines</span></label>
+    </div>
+    <div class="row yes-only"><span data-hi="अतिथियों की संख्या">Number of guests</span>
+      <div class="step"><button type="button" id="minus" aria-label="One less" data-hi-aria-label="एक कम">−</button><output id="count">2</output><button type="button" id="plus" aria-label="One more" data-hi-aria-label="एक और">+</button></div>
+    </div>
+    <fieldset class="evs yes-only" id="rsvpEvents"><legend data-hi="किन कार्यक्रमों में आएँगे">Attending</legend></fieldset>
+    <label class="fld"><span data-hi="दंपति के लिए संदेश (वैकल्पिक)">A note for the couple (optional)</span><textarea id="rNote" rows="2" maxlength="300"></textarea></label>
+    <p class="err" id="rErr" hidden data-hi="कृपया अपना नाम लिखें">Please write your name</p>
+    <button class="btn solid wide-btn" type="submit" data-hi="व्हाट्सऐप पर उत्तर भेजें">Send reply on WhatsApp</button>
+    <p class="privacy" data-hi="आपका उत्तर केवल व्हाट्सऐप पर परिवार तक जाएगा। इस पेज पर कुछ भी सेव नहीं होता।">Your reply goes only to the family, on WhatsApp. Nothing is stored on this page.</p>
+  </form></div>
+</section>
+</main>
+
+<!-- ============ THANK YOU (after the RSVP) ============ -->
+<div class="thanks" id="thanks" hidden role="dialog" aria-modal="true" aria-labelledby="tyTitle">
+  <div class="thanks-card paper">
+    <div class="mono-wrap"><img class="wreath" src="assets/art/wreath.svg" alt=""><div class="mono"><span class="foil" data-x>{b}</span><i class="foil-line"></i><span class="foil" data-x>{g}</span></div></div>
+    <p class="ty foil" id="tyTitle" data-hi="धन्यवाद, {name}">Thank you, {name}</p>
+    <p class="ty-msg ty-yes" data-hi="आपका उत्तर भेजा जा रहा है। आपके साथ यह उत्सव मनाने की प्रतीक्षा रहेगी।">Your reply is on its way. We can't wait to celebrate with you.</p>
+    <p class="ty-msg ty-no" data-hi="आपका उत्तर भेजा जा रहा है। आपकी कमी खलेगी — आपके आशीर्वाद के लिए धन्यवाद।">Your reply is on its way. We will miss you — thank you for your blessings.</p>
+    <a class="again" id="waAgain" href="#" target="_blank" rel="noopener" data-hi="व्हाट्सऐप नहीं खुला? यहाँ टैप करें">WhatsApp didn't open? Tap here</a>
+    <button class="btn solid" id="tyClose" type="button" data-hi="निमंत्रण पर लौटें">Back to the invitation</button>
+  </div>
+</div>
+
+<footer class="foot">
+  <img class="sprig" src="assets/art/sprig.svg" alt="">
+  <button class="hashtag foil" id="hashtag" type="button" data-x>{hashtag}</button>
+  <p class="small" data-hi="हैशटैग कॉपी करने के लिए उस पर टैप करें">Tap the hashtag to copy it</p>
+  <button class="btn ghost light" id="shareBtn" type="button" data-hi="निमंत्रण साझा करें">Share this invitation</button>
+  <p class="sign fam" data-hi="सप्रेम, कपूर एवं मल्होत्रा परिवार">With love, the Kapoor &amp; Malhotra families</p>
+  <p class="sign fam-alt" data-hi="सप्रेम, {bride} और {groom}">With love, {bride} &amp; {groom}</p>
+
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ============ SETTINGS: every name, date, place and message the script uses ============
+  Dates are in India time (IST). With ?groom=&bride=&date= in the link, the wedding moves to that date and every
+  other event (and the reply-by date) moves by the same number of days; contacts marked "family": true then show only
+  their role, and lines with class="fam" (parents, elders, the weather note) are hidden. Put a path such as assets/audio/our-song.mp3
+  in "song" to play that file instead of the piano tune made in the browser (the build checks the file exists). -->
+<script type="application/json" id="site-data">
+{
+  "couple": {
+    "bride": { "first": { "en": "Ananya", "hi": "अनन्या" }, "last": { "en": "Kapoor", "hi": "कपूर" } },
+    "groom": { "first": { "en": "Vivaan", "hi": "विवान" }, "last": { "en": "Malhotra", "hi": "मल्होत्रा" } }
+  },
+  "city": { "en": "New Delhi", "hi": "नई दिल्ली" },
+  "venue": { "en": "The Ivory Courtyard", "hi": "द आइवरी कोर्टयार्ड" },
+  "address": { "en": "Mehrauli, New Delhi 110030", "hi": "महरौली, नई दिल्ली 110030" },
+  "map": "Mehrauli, New Delhi",
+  "title": { "en": "{bride} & {groom} · Wedding Invitation", "hi": "{bride} और {groom} · विवाह निमंत्रण" },
+  "hashtag": "#{Bride}Weds{Groom}",
+  "whatsapp": "919714257330",
+  "rsvp_by": "2027-01-15",
+  "song": "",
+  "events": [
+    { "id": "mehendi", "name": { "en": "Mehendi", "hi": "मेहंदी" }, "date": "2027-02-10", "start": "16:00", "end": "20:00",
+      "place": { "en": "The Fountain Lawn, The Ivory Courtyard", "hi": "फ़व्वारा लॉन, द आइवरी कोर्टयार्ड" },
+      "about": { "en": "Henna, chai and folk songs in the winter sun", "hi": "सर्दियों की धूप में मेहंदी, चाय और लोकगीत" },
+      "dress": { "en": "Mint, marigold and easy cottons", "hi": "पुदीना हरा, गेंदा पीला और हल्के सूती कपड़े" },
+      "swatches": [ { "c": "#A9CBB2", "n": { "en": "Mint", "hi": "पुदीना" } }, { "c": "#E2A33E", "n": { "en": "Marigold", "hi": "गेंदा" } }, { "c": "#F0E7D4", "n": { "en": "Ivory cotton", "hi": "हाथीदाँत सूती" } } ] },
+    { "id": "sangeet", "name": { "en": "Sangeet", "hi": "संगीत" }, "date": "2027-02-11", "start": "19:30", "end": "23:30",
+      "place": { "en": "The Ballroom, The Ivory Courtyard", "hi": "बॉलरूम, द आइवरी कोर्टयार्ड" },
+      "about": { "en": "Dances by both families — bring your best steps", "hi": "दोनों परिवारों के नृत्य — अपने सबसे अच्छे स्टेप्स साथ लाएँ" },
+      "dress": { "en": "Midnight blues with a little sparkle", "hi": "गहरा नीला और थोड़ी-सी चमक" },
+      "swatches": [ { "c": "#1F2A4A", "n": { "en": "Midnight", "hi": "आधी रात नीला" } }, { "c": "#C8CCD2", "n": { "en": "Silver", "hi": "चाँदी" } }, { "c": "#6D1F36", "n": { "en": "Wine", "hi": "वाइन" } } ] },
+    { "id": "wedding", "main": true, "name": { "en": "The Wedding", "hi": "शुभ विवाह" }, "date": "2027-02-12", "start": "19:30", "end": "23:59",
+      "place": { "en": "The Courtyard, The Ivory Courtyard", "hi": "मुख्य आँगन, द आइवरी कोर्टयार्ड" },
+      "about": { "en": "Baraat at 6:30 PM · pheras at 9:00 PM · dinner to follow", "hi": "बारात शाम 6:30 बजे · फेरे रात 9:00 बजे · तत्पश्चात् भोज" },
+      "dress": { "en": "Ivory, blush and gold — traditional", "hi": "हाथीदाँत सफ़ेद, गुलाबी और सुनहरा — पारंपरिक" },
+      "swatches": [ { "c": "#F2E9D8", "n": { "en": "Ivory", "hi": "हाथीदाँत" } }, { "c": "#E6B8AC", "n": { "en": "Blush", "hi": "गुलाबी" } }, { "c": "#C6A050", "n": { "en": "Gold", "hi": "सुनहरा" } } ] },
+    { "id": "reception", "name": { "en": "Reception", "hi": "स्वागत समारोह" }, "date": "2027-02-13", "start": "20:00", "end": "23:30",
+      "place": { "en": "The Linen Hall, The Ivory Courtyard", "hi": "लिनन हॉल, द आइवरी कोर्टयार्ड" },
+      "about": { "en": "Dinner, toasts and dancing", "hi": "रात्रिभोज, शुभकामनाएँ और नृत्य" },
+      "dress": { "en": "Black tie or Indo-western, in ink and champagne", "hi": "ब्लैक टाई या इंडो-वेस्टर्न — स्याही नीला और शैम्पेन" },
+      "swatches": [ { "c": "#1E2B45", "n": { "en": "Ink", "hi": "स्याही" } }, { "c": "#E7D8B4", "n": { "en": "Champagne", "hi": "शैम्पेन" } }, { "c": "#19191B", "n": { "en": "Black", "hi": "काला" } } ] }
+  ],
+  "contacts": [
+    { "name": { "en": "Rohan Kapoor", "hi": "रोहन कपूर" }, "role": { "en": "Bride's brother", "hi": "वधू के भाई" }, "phone": "+91 97142 57330", "family": true },
+    { "name": { "en": "Kabir Malhotra", "hi": "कबीर मल्होत्रा" }, "role": { "en": "Groom's cousin", "hi": "वर के चचेरे भाई" }, "phone": "+91 97142 57330", "family": true },
+    { "name": { "en": "Stay desk", "hi": "आवास डेस्क" }, "role": { "en": "Rooms and travel", "hi": "कमरे और यात्रा" }, "phone": "+91 97142 57330" }
+  ],
+  "labels": {
+    "ist": { "en": "IST", "hi": "IST" },
+    "local": { "en": "that is {time} where you are", "hi": "आपके यहाँ उस समय {time}" },
+    "dress": { "en": "Dress code", "hi": "पोशाक" },
+    "directions": { "en": "Directions", "hi": "रास्ता देखें" },
+    "gcal": { "en": "Google Calendar", "hi": "गूगल कैलेंडर" },
+    "ics": { "en": "Apple / Outlook", "hi": "एप्पल / आउटलुक" },
+    "call": { "en": "Call", "hi": "कॉल करें" },
+    "dayparts": { "en": ["", "", "", ""], "hi": ["सुबह", "दोपहर", "शाम", "रात"] },
+    "o_clock": { "en": "", "hi": "बजे" },
+    "copied_link": { "en": "Link copied — paste it in any chat", "hi": "लिंक कॉपी हो गया — किसी भी चैट में भेजें" },
+    "copied_addr": { "en": "Address copied", "hi": "पता कॉपी हो गया" },
+    "copied_tag": { "en": "Hashtag copied", "hi": "हैशटैग कॉपी हो गया" },
+    "date_set": { "en": "The foil has caught the light", "hi": "फ़ॉइल पर रोशनी पड़ गई" }
+  },
+  "calendar": {
+    "title": { "en": "{event} · {bride} & {groom}", "hi": "{event} · {bride} और {groom}" },
+    "details": { "en": "Wedding celebrations of {bride} & {groom}. Your invitation: {url}", "hi": "{bride} और {groom} का विवाह उत्सव। आपका निमंत्रण: {url}" }
+  },
+  "message": {
+    "en": "RSVP for the wedding of {bride} & {groom}\nName: {name}\nReply: {answer}\nGuests: {count}\nEvents: {events}\nNote: {note}",
+    "hi": "{bride} और {groom} के विवाह के लिए उत्तर\nनाम: {name}\nउत्तर: {answer}\nअतिथि: {count}\nकार्यक्रम: {events}\nसंदेश: {note}",
+    "yes": { "en": "Joyfully accepts", "hi": "सहर्ष स्वीकार" },
+    "no": { "en": "Regretfully declines", "hi": "खेद सहित अस्वीकार" },
+    "none": { "en": "—", "hi": "—" }
+  },
+  "share": {
+    "title": { "en": "{bride} & {groom} · Wedding Invitation", "hi": "{bride} और {groom} · विवाह निमंत्रण" },
+    "text": { "en": "{bride} & {groom} are getting married — {weekday}, {date}, {city}. Your invitation:", "hi": "{bride} और {groom} का शुभ विवाह — {weekday}, {date}, {city}। आपका निमंत्रण:" }
+  }
+}
+</script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><script src="./wedding-link.config.js"></script><script src="./wedding-link.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wedding Invitation</title>
+<meta name="description" content="We are getting married in Lucknow. Haldi, Mehendi, Sangeet, Shaadi and Reception — you are invited!">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#8A1046">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shubh Vivah · Wedding Invitation">
+<meta property="og:description" content="You are invited! Lucknow · Haldi, Mehendi, Sangeet, Shaadi, Reception">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&amp;family=Yatra+One&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+<style>html{background:#5E0A2E}body{margin:0}</style>
+</head>
+<body class="is-locked">
+
+<!-- ============ 1. THE OPENING: a curtain of marigold strands; pull the string (or tap) ============ -->
+<div class="curtain" id="curtain" role="dialog" aria-modal="true" aria-labelledby="curtain-names">
+  <div class="curtain__back" aria-hidden="true"></div>
+  <div class="curtain__strands" id="strands" aria-hidden="true"></div>
+  <div class="curtain__toran" aria-hidden="true"></div>
+  <div class="curtain__plaque">
+    <p class="plaque__kicker" data-hi="॥ शुभ विवाह ॥">॥ Shubh Vivah ॥</p>
+    <p class="plaque__names" id="curtain-names"><span data-name="bride">Pihu</span> <span class="amp" data-hi="संग">&amp;</span> <span data-name="groom">Shaurya</span></p>
+    <p class="plaque__greet" data-show="guest" data-hi="{guest}, आपका स्वागत है!"><span data-name="guest">Sharma Family</span>, aapka swagat hai!</p>
+    <p class="plaque__greet" data-show="noguest" data-hi="आप सभी का स्वागत है!">Aap sabka swagat hai!</p>
+    <p class="plaque__hint" data-hi="डोरी नीचे खींचिए">Pull the string down</p>
+  </div>
+  <div class="pull" id="pull" aria-hidden="true">
+    <span class="pull__cord"></span>
+    <img class="pull__tassel" src="assets/art/tassel.svg" alt="" draggable="false">
+  </div>
+  <button class="curtain__open" id="open-btn" type="button" data-hi="निमंत्रण खोलें">Open invitation</button>
+</div>
+
+<!-- floating buttons: language and music -->
+<div class="ctl-bar">
+  <button class="ctl ctl--lang" id="lang-btn" type="button" aria-label="हिंदी में पढ़ें / Read in English" data-hi-label="Read in English / अंग्रेज़ी में पढ़ें"><span data-hi="English">हिंदी</span></button>
+</div>
+<button class="ctl ctl--music" id="music-btn" type="button" aria-pressed="false" aria-label="Music on or off" data-hi-label="संगीत चालू या बंद">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path class="ic-note" d="M9 18.5a2.5 2.5 0 1 1-2-2.45V5l11-2v12.5a2.5 2.5 0 1 1-2-2.45V7.2L9 8.5z"/><path class="ic-off" d="M3 3l18 18" /></svg>
+  <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+</button>
+
+<main id="main">
+
+<!-- ============ 2. HERO: the courtyard ============ -->
+<section class="hero" id="hero" aria-labelledby="hero-names">
+  <div class="toran-strip" aria-hidden="true"></div>
+  <div class="hero__strands" aria-hidden="true">
+    <img src="assets/art/strand-a.svg" alt=""><img src="assets/art/strand-c.svg" alt=""><img src="assets/art/strand-b.svg" alt="">
+    <img src="assets/art/strand-b.svg" alt=""><img src="assets/art/strand-a.svg" alt=""><img src="assets/art/strand-c.svg" alt="">
+  </div>
+  <div class="hero__panel">
+    <img class="hero__arch" src="assets/art/arch-top.svg" alt="">
+    <div class="hero__body">
+      <div class="monogram" aria-hidden="true">
+        <img src="assets/art/wreath.svg" alt="">
+        <span class="monogram__text"><span data-name="bi">P</span><small>&amp;</small><span data-name="gi">S</span></span>
+      </div>
+      <p class="hero__greet" data-show="guest" data-hi="प्रिय {guest}, आप सादर आमंत्रित हैं">Dear <span data-name="guest">Sharma Family</span>, you are invited!</p>
+      <p class="hero__kicker" data-hi="शुभ विवाह">Shubh Vivah</p>
+      <h1 class="hero__names" id="hero-names"><span class="hero__name" data-name="bride">Pihu</span><span class="hero__amp" data-hi="संग">&amp;</span><span class="hero__name" data-name="groom">Shaurya</span></h1>
+      <p class="hero__date"><span data-date="main-long">Sunday, 7 February 2027</span></p>
+      <p class="hero__city" data-t="city">Lucknow</p>
+      <p class="hero__line" data-hi="दो परिवार, एक बड़ा जश्न — और आप इसका हिस्सा हैं।">Two families, one big celebration — and you are part of it.</p>
+      <a class="hero__scroll" href="#invite"><span data-hi="नीचे देखिए">Scroll down</span><img src="assets/art/bell.svg" alt=""></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. FORMAL INVITATION CARD ============ -->
+<section class="sec sec--invite" id="invite" aria-labelledby="card-blessing">
+  <div class="card reveal-up">
+    <img class="card__kalash" src="assets/art/kalash.svg" alt="">
+    <p class="card__blessing" id="card-blessing" lang="hi">॥ श्री गणेशाय नमः ॥</p>
+    <p class="card__small" data-hi="पूज्य दादा-दादी के आशीर्वाद से">With the blessings of our grandparents</p>
+    <p class="card__elders" data-hi="स्व. श्री रामनारायण अग्रवाल एवं श्रीमती शांति देवी अग्रवाल&lt;br&gt;श्री कृष्ण लाल मेहरा एवं श्रीमती सुशीला मेहरा">Late Shri Ramnarayan Agarwal &amp; Smt. Shanti Devi Agarwal<br>Shri Krishan Lal Mehra &amp; Smt. Sushila Mehra</p>
+    <p class="card__parents" data-hi="श्रीमती कविता एवं श्री राजेश अग्रवाल">Smt. Kavita &amp; Shri Rajesh Agarwal</p>
+    <p class="card__text" data-hi="अपनी सुपुत्री के शुभ विवाह में आपको सपरिवार सादर आमंत्रित करते हैं">joyfully invite you and your family to the wedding of their daughter</p>
+    <p class="card__honor" data-hi="सौभाग्यकांक्षिणी"></p>
+    <p class="card__name"><span data-name="bride_full">Pihu Agarwal</span></p>
+    <p class="card__with" data-hi="संग">with</p>
+    <p class="card__honor" data-hi="चिरंजीव"></p>
+    <p class="card__name"><span data-name="groom_full">Shaurya Mehra</span></p>
+    <p class="card__text" data-hi="सुपुत्र श्रीमती नीलम एवं श्री अनिल मेहरा">son of Smt. Neelam &amp; Shri Anil Mehra</p>
+    <div class="card__rule" aria-hidden="true"></div>
+    <p class="card__when"><span data-date="main-long">Sunday, 7 February 2027</span></p>
+    <p class="card__muhurat" data-hi="फेरों का शुभ मुहूर्त: रात 9:15 बजे (IST)">Pheras at the shubh muhurat, 9:15 PM IST</p>
+    <p class="card__where" data-t="venue.name">Gulab Bagh Haveli</p>
+    <p class="card__where-small" data-t="city">Lucknow</p>
+    <p class="card__from" data-hi="स्वागतोत्सुक: अग्रवाल एवं मेहरा परिवार">With love: the Agarwal and Mehra families</p>
+  </div>
+</section>
+
+<!-- ============ 4. DATE REVEAL: beat the dhol ============ -->
+<section class="sec sec--dhol" id="date" aria-labelledby="date-title">
+  <h2 class="sec__title" id="date-title" data-hi="शुभ तिथि">The big day</h2>
+  <p class="sec__sub" data-hi="ढोल बजाइए — हर थाप पर तारीख़ का एक हिस्सा खुलेगा">Play the dhol — every beat opens one part of the date</p>
+  <div class="slots">
+    <div class="slot"><span class="slot__val" data-date="main-day">07</span><span class="slot__lab" data-hi="दिन">Day</span><span class="slot__lid" aria-hidden="true"><img src="assets/art/marigold.svg" alt=""></span></div>
+    <div class="slot slot--wide"><span class="slot__val" data-date="main-month">February</span><span class="slot__lab" data-hi="महीना">Month</span><span class="slot__lid" aria-hidden="true"><img src="assets/art/marigold.svg" alt=""></span></div>
+    <div class="slot"><span class="slot__val" data-date="main-year">2027</span><span class="slot__lab" data-hi="साल">Year</span><span class="slot__lid" aria-hidden="true"><img src="assets/art/marigold.svg" alt=""></span></div>
+  </div>
+  <button class="dhol" id="dhol" type="button" aria-label="Beat the dhol to reveal the date" data-hi-label="तारीख़ देखने के लिए ढोल बजाइए">
+    <img src="assets/art/dhol.svg" alt="" draggable="false">
+    <span class="dhol__ring" aria-hidden="true"></span>
+  </button>
+  <p class="dhol__hint"><span data-hi="ढोल पर थाप दीजिए">Tap the dhol</span> <span class="beats" id="beats" aria-hidden="true"><i></i><i></i><i></i></span></p>
+  <div class="dhol__done" id="dhol-done">
+    <p class="dhol__full"><span data-date="main-long">Sunday, 7 February 2027</span></p>
+    <p class="dhol__note" data-hi="तारीख़ पक्की! अब कैलेंडर में लिख लीजिए:">It's a date! Save it in your calendar:</p>
+    <div class="btn-row" id="save-date"></div>
+  </div>
+
+  <!-- countdown: a hanging tear-off calendar -->
+  <div class="count" id="countdown">
+    <p class="count__title" data-hi="उल्टी गिनती शुरू!">The countdown has begun!</p>
+    <div class="count__rod" aria-hidden="true"></div>
+    <div class="count__cards" role="timer" aria-live="off">
+      <div class="leaf"><span class="leaf__num" id="cd-d">000</span><span class="leaf__lab" data-hi="दिन">Days</span></div>
+      <div class="leaf"><span class="leaf__num" id="cd-h">00</span><span class="leaf__lab" data-hi="घंटे">Hours</span></div>
+      <div class="leaf"><span class="leaf__num" id="cd-m">00</span><span class="leaf__lab" data-hi="मिनट">Minutes</span></div>
+      <div class="leaf"><span class="leaf__num" id="cd-s">00</span><span class="leaf__lab" data-hi="सेकंड">Seconds</span></div>
+    </div>
+    <p class="count__done" id="count-done" hidden data-hi="शादी मुबारक! जश्न शुरू हो चुका है।">Shaadi mubarak! The celebrations have begun.</p>
+  </div>
+</section>
+
+<!-- ============ 5. EVENTS (filled from the settings block) ============ -->
+<section class="sec sec--events" id="events" aria-labelledby="events-title">
+  <h2 class="sec__title" id="events-title" data-hi="रस्में और जश्न">The celebrations</h2>
+  <p class="sec__sub" data-hi="चार दिन, पाँच रस्में — हर दिन का अपना रंग">Four days, five functions — and every day has its own colour</p>
+  <div class="events" id="events-list"></div>
+</section>
+
+<!-- ============ 6. WHO'S WHO ============ -->
+<section class="sec sec--family" id="family" aria-labelledby="family-title">
+  <h2 class="sec__title" id="family-title" data-hi="कौन हैं कौन">Who's who</h2>
+  <p class="sec__sub" data-hi="ताकि आपको पता रहे किसके पैर छूने हैं और किसके साथ नाचना है">So you know whose feet to touch — and whom to dance with</p>
+  <div class="family">
+    <div class="side reveal-up">
+      <h3 class="side__title"><span data-hi="लड़की वाले">Ladkiwale</span><small data-hi="अग्रवाल परिवार">the Agarwals</small></h3>
+      <div class="star"><span class="star__init" data-name="bi">P</span><p><b data-hi="दुल्हन">The bride</b><span data-name="bride_full">Pihu Agarwal</span></p></div>
+      <ul class="people">
+        <li><b data-hi="दादा-दादी">Dada-Dadi</b><span data-hi="स्व. श्री रामनारायण अग्रवाल एवं श्रीमती शांति देवी अग्रवाल">Late Shri Ramnarayan Agarwal &amp; Smt. Shanti Devi Agarwal</span><i data-hi="दादी: सभी रस्मों की मुखिया">Dadi: head of all the rasams</i></li>
+        <li><b data-hi="मम्मी-पापा">Mummy-Papa</b><span data-hi="श्रीमती कविता एवं श्री राजेश अग्रवाल">Smt. Kavita &amp; Shri Rajesh Agarwal</span><i data-hi="सबसे बड़े दिल वाले मेज़बान">Hosts with the biggest hearts</i></li>
+        <li><b data-hi="भैया">Bhaiya</b><span data-hi="रोहन अग्रवाल">Rohan Agarwal</span><i data-hi="इंतज़ाम के मुखिया">Chief of arrangements</i></li>
+        <li><b data-hi="बहन">Behen</b><span data-hi="अन्या अग्रवाल">Anya Agarwal</span><i data-hi="जूता छुपाई की मास्टरमाइंड">Joota chupai mastermind</i></li>
+        <li><b data-hi="मामा-मामी">Mama-Mami</b><span data-hi="श्री सुनील एवं श्रीमती रेखा गुप्ता">Shri Sunil &amp; Smt. Rekha Gupta</span><i data-hi="भात लेकर आएंगे">Bringing the bhaat</i></li>
+      </ul>
+    </div>
+    <div class="side side--groom reveal-up">
+      <h3 class="side__title"><span data-hi="लड़के वाले">Ladkewale</span><small data-hi="मेहरा परिवार">the Mehras</small></h3>
+      <div class="star"><span class="star__init" data-name="gi">S</span><p><b data-hi="दूल्हा">The groom</b><span data-name="groom_full">Shaurya Mehra</span></p></div>
+      <ul class="people">
+        <li><b data-hi="दादा-दादी">Dada-Dadi</b><span data-hi="श्री कृष्ण लाल मेहरा एवं श्रीमती सुशीला मेहरा">Shri Krishan Lal Mehra &amp; Smt. Sushila Mehra</span><i data-hi="दादाजी: बारात में सबसे आगे">Dadaji: first in the baraat</i></li>
+        <li><b data-hi="मम्मी-पापा">Mummy-Papa</b><span data-hi="श्रीमती नीलम एवं श्री अनिल मेहरा">Smt. Neelam &amp; Shri Anil Mehra</span><i data-hi="दिन गिन रहे हैं">Counting the days</i></li>
+        <li><b data-hi="बहन">Behen</b><span data-hi="इरा मेहरा">Ira Mehra</span><i data-hi="घोड़ी सजाने की इंचार्ज">In charge of decorating the ghodi</i></li>
+        <li><b data-hi="भाई">Cousin</b><span data-hi="विक्रम मेहरा">Vikram Mehra</span><i data-hi="बारात के DJ की फ़रमाइशें इन्हें बताइए">Takes the baraat DJ requests</i></li>
+        <li><b data-hi="बुआ-फूफाजी">Bua-Fufaji</b><span data-hi="श्रीमती मीना एवं श्री विनोद कपूर">Smt. Meena &amp; Shri Vinod Kapoor</span><i data-hi="नागिन डांस की अगुवाई">Leading the naagin dance</i></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. OUR STORY: three kites ============ -->
+<section class="sec sec--story" id="story" aria-labelledby="story-title">
+  <h2 class="sec__title" id="story-title" data-hi="हमारी कहानी, तीन पतंगों में">Our story, in three kites</h2>
+  <ol class="kites">
+    <li class="kite reveal-up">
+      <svg class="kite__art" viewBox="0 0 60 80" aria-hidden="true"><path d="M30 2 56 32 30 62 4 32z" fill="#E0115F"/><path d="M30 2 30 62M4 32h52" stroke="#FFC21A" stroke-width="2.5"/><path d="M30 62q-6 8 2 12t-4 6" stroke="#7A3E12" fill="none" stroke-width="1.5"/></svg>
+      <p class="kite__year" data-hi="2019 · पेंच">2019 · The kite fight</p>
+      <p class="kite__text" data-hi="लखनऊ की एक सर्द छत पर {bride} की पतंग ने {groom} की पतंग काट दी। उसने दोबारा पेंच लड़ाने की ज़िद की — आज तक कर रहा है।">On a winter rooftop in Lucknow, <span data-name="bride">Pihu</span>'s kite cut <span data-name="groom">Shaurya</span>'s. He asked for a rematch. He is still asking.</p>
+    </li>
+    <li class="kite reveal-up">
+      <svg class="kite__art" viewBox="0 0 60 80" aria-hidden="true"><path d="M30 2 56 32 30 62 4 32z" fill="#FFC21A"/><path d="M30 2 30 62M4 32h52" stroke="#E0115F" stroke-width="2.5"/><path d="M30 62q-6 8 2 12t-4 6" stroke="#7A3E12" fill="none" stroke-width="1.5"/></svg>
+      <p class="kite__year" data-hi="2023 · हज़ार कुल्हड़ चाय">2023 · A thousand kulhads of chai</p>
+      <p class="kite__text" data-hi="लंबी सैर, उससे भी लंबी बातें, और हर रविवार उसी पुरानी दुकान की चाय।">Long walks, even longer talks, and chai at the same old stall every Sunday.</p>
+    </li>
+    <li class="kite reveal-up">
+      <svg class="kite__art" viewBox="0 0 60 80" aria-hidden="true"><path d="M30 2 56 32 30 62 4 32z" fill="#FF8A1F"/><path d="M30 2 30 62M4 32h52" stroke="#E0115F" stroke-width="2.5"/><path d="M30 62q-6 8 2 12t-4 6" stroke="#7A3E12" fill="none" stroke-width="1.5"/></svg>
+      <p class="kite__year" data-hi="2026 · हाँ!">2026 · Haan!</p>
+      <p class="kite__text" data-hi="{groom} ने पूछा, {bride} ने कहा हाँ — और दोनों परिवारों ने एक साथ कहा: शुभ!">
+<span data-name="groom">Shaurya</span> asked, <span data-name="bride">Pihu</span> said haan — and both families said, together: Shubh!</p>
+    </li>
+  </ol>
+</section>
+
+<!-- ============ 8. VENUE ============ -->
+<section class="sec sec--venue" id="venue" aria-labelledby="venue-title">
+  <h2 class="sec__title" id="venue-title" data-hi="विवाह स्थल">The venue</h2>
+  <div class="venue reveal-up">
+    <img class="venue__arch" src="assets/art/arch-top.svg" alt="">
+    <div class="venue__body">
+      <img class="venue__rangoli" src="assets/art/rangoli.svg" alt="">
+      <p class="venue__name" data-t="venue.name">Gulab Bagh Haveli</p>
+      <p class="venue__addr" data-t="venue.address">Old City, Lucknow, Uttar Pradesh</p>
+      <p class="venue__note" data-hi="सभी रस्में यहीं होंगी — आँगन, बाग़, दरबार हॉल और रोज़ गार्डन में।">Every function is here — in the courtyard, the garden, the Darbar Hall and the Rose Garden.</p>
+      <div class="btn-row">
+        <a class="btn btn--rani" id="venue-map" href="https://www.google.com/maps/search/?api=1&amp;query=Lucknow" target="_blank" rel="noopener" data-hi="रास्ता देखें">Directions</a>
+        <button class="btn btn--ghost" id="venue-copy" type="button" data-hi="पता कॉपी करें">Copy address</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 9. GOOD TO KNOW + CONTACTS ============ -->
+<section class="sec sec--know" id="know" aria-labelledby="know-title">
+  <h2 class="sec__title" id="know-title" data-hi="काम की बातें">Good to know</h2>
+  <div class="know">
+    <div class="tip reveal-up"><span class="tip__ic" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M3 20V9l9-6 9 6v11h-6v-6H9v6z"/></svg></span>
+      <h3 data-hi="ठहरना">Stay</h3><p data-hi="बाहर से आने वाले मेहमानों के लिए हवेली और पास के होटल में कमरे रखे हैं — RSVP में बता दीजिए।">Rooms for outstation guests are kept at the haveli and a hotel nearby — just tell us in your RSVP.</p></div>
+    <div class="tip reveal-up"><span class="tip__ic" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M5 16V7a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v9l1 3H4zM7 8v4h10V8zM7 15h2m6 0h2"/></svg></span>
+      <h3 data-hi="आना-जाना">Travel</h3><p data-hi="लखनऊ एयरपोर्ट लगभग 40 मिनट और रेलवे स्टेशन लगभग 25 मिनट दूर है। आने का समय बता दीजिए — गाड़ी भेज देंगे।">Lucknow airport is about 40 minutes away, the railway station about 25. Send us your arrival time and we will send a car.</p></div>
+    <div class="tip reveal-up"><span class="tip__ic" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3m0 15v3M1.5 12h3m15 0h3M4.6 4.6l2.1 2.1m10.6 10.6 2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg></span>
+      <h3 data-hi="मौसम">Weather</h3><p data-hi="फ़रवरी में लखनऊ का मौसम 10–24 °C रहता है। शामें ठंडी होती हैं — फेरों के लिए शॉल साथ रखिए।">February in Lucknow is 10–24 °C. Evenings get cold — bring a shawl for the pheras.</p></div>
+    <div class="tip reveal-up"><span class="tip__ic" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.5"/><path d="M5 21c0-4 3-7 7-7s7 3 7 7z"/></svg></span>
+      <h3 data-hi="बच्चे">Little ones</h3><p data-hi="बच्चों का दिल से स्वागत है — हर रस्म में खेलों वाला किड्स कॉर्नर होगा।">Children are most welcome — every function has a kids' corner with games.</p></div>
+  </div>
+  <div class="contacts reveal-up">
+    <h3 class="contacts__title" data-hi="कोई भी मदद? फ़ोन कीजिए">Need help? Call us</h3>
+    <a class="contact" href="tel:+919714257330"><b data-hi="रोहन अग्रवाल">Rohan Agarwal</b><span data-hi="दुल्हन के भैया">Bride's brother</span><em>+91 97142 57330</em></a>
+    <a class="contact" href="tel:+919714257330"><b data-hi="विक्रम मेहरा">Vikram Mehra</b><span data-hi="दूल्हे के भाई">Groom's cousin</span><em>+91 97142 57330</em></a>
+    <a class="contact" href="tel:+919714257330"><b data-hi="सुनील गुप्ता (मामाजी)">Sunil Gupta (Mama ji)</b><span data-hi="ठहरना और गाड़ी">Stay and travel</span><em>+91 97142 57330</em></a>
+  </div>
+</section>
+
+<!-- ============ 10. RSVP (opens WhatsApp only; nothing is stored) ============ -->
+<section class="sec sec--rsvp" id="rsvp" aria-labelledby="rsvp-title">
+  <h2 class="sec__title" id="rsvp-title" data-hi="आप आ रहे हैं न?">You're coming, na?</h2>
+  <p class="sec__sub"><span data-hi="कृपया जवाब दीजिए">Please reply by</span> <b data-date="rsvp-by">20 January 2027</b><span data-hi=" तक — ढोल, खाने और डांस फ़्लोर की तैयारी इसी से होगी।"> — it helps us plan the dhol, the food and the dance floor.</span></p>
+  <form class="rsvp reveal-up" id="rsvp-form" novalidate>
+    <label class="rsvp__label" for="r-name" data-hi="आपका नाम">Your name</label>
+    <input class="rsvp__input" id="r-name" name="name" type="text" autocomplete="name" maxlength="60" placeholder="e.g. Sharma Family" data-hi-placeholder="जैसे: शर्मा परिवार">
+    <fieldset class="rsvp__set">
+      <legend class="rsvp__label" data-hi="क्या आप आएंगे?">Will you come?</legend>
+      <div class="choice">
+        <label class="choice__opt"><input type="radio" name="answer" value="yes" checked><span data-hi="हाँ, ज़रूर आएंगे!">Yes, we'll be there!</span></label>
+        <label class="choice__opt"><input type="radio" name="answer" value="no"><span data-hi="माफ़ कीजिए, नहीं आ पाएंगे">Sorry, we can't come</span></label>
+      </div>
+    </fieldset>
+    <div class="rsvp__set rsvp__count" id="count-row">
+      <span class="rsvp__label" id="r-count-label" data-hi="कितने लोग?">How many people?</span>
+      <div class="stepper" role="group" aria-labelledby="r-count-label">
+        <button type="button" id="r-minus" aria-label="One less" data-hi-label="एक कम">−</button>
+        <output id="r-count" aria-live="polite">2</output>
+        <button type="button" id="r-plus" aria-label="One more" data-hi-label="एक और">+</button>
+      </div>
+    </div>
+    <fieldset class="rsvp__set" id="r-events-set">
+      <legend class="rsvp__label" data-hi="किन रस्मों में आएंगे?">Which functions?</legend>
+      <div class="tags" id="r-events"></div>
+    </fieldset>
+    <label class="rsvp__label" for="r-msg" data-hi="दूल्हा-दुल्हन के लिए आशीर्वाद (चाहें तो)">A blessing for the couple (optional)</label>
+    <textarea class="rsvp__input" id="r-msg" rows="3" maxlength="300"></textarea>
+    <button class="btn btn--wa" type="submit">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.7-1.1-4.4-3.9-4.6-4.1-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.3z"/></svg>
+      <span data-hi="WhatsApp पर जवाब भेजें">Send reply on WhatsApp</span>
+    </button>
+    <p class="rsvp__privacy" data-hi="आपका जवाब सिर्फ़ परिवार के WhatsApp पर जाता है — और कहीं नहीं। यह पेज कुछ भी सेव नहीं करता।">Your reply goes only to the family's WhatsApp — nowhere else. This page saves nothing.</p>
+  </form>
+</section>
+
+</main>
+
+<!-- ============ 11. FOOTER ============ -->
+<footer class="foot">
+  <div class="toran-strip" aria-hidden="true"></div>
+  <div class="monogram monogram--foot" aria-hidden="true"><img src="assets/art/wreath.svg" alt=""><span class="monogram__text"><span data-name="bi">P</span><small>&amp;</small><span data-name="gi">S</span></span></div>
+  <p class="foot__love" data-hi="आपके आने से ही तो शादी पूरी होगी!">Aapke aane se hi toh shaadi poori hogi!</p>
+  <p class="foot__names"><span data-name="bride">Pihu</span> <span data-hi="संग">&amp;</span> <span data-name="groom">Shaurya</span></p>
+  <p class="foot__tag" id="hashtag">#ShauryaKiPihu</p>
+  <p class="foot__tagnote" data-hi="फ़ोटो पोस्ट करें तो यह हैशटैग ज़रूर लगाइए">Use this hashtag when you post photos</p>
+  <button class="btn btn--share" id="share-btn" type="button">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16a3 3 0 0 0-2.4 1.2l-6.7-3.4a3 3 0 0 0 0-1.6l6.7-3.4A3 3 0 1 0 15 7l-6.7 3.4a3 3 0 1 0 0 3.2L15 17a3 3 0 1 0 3-1z"/></svg>
+    <span data-hi="फ़ैमिली ग्रुप में शेयर करें">Share in the family group</span>
+  </button>
+
+</footer>
+
+<!-- thank-you after the RSVP (peak-end) -->
+<div class="thanks" id="thanks" hidden role="dialog" aria-modal="true" aria-labelledby="thanks-title">
+  <div class="thanks__card">
+    <img class="thanks__wreath" src="assets/art/wreath.svg" alt="">
+    <h2 class="thanks__title" id="thanks-title"><span data-hi="धन्यवाद">Dhanyavaad</span>, <span data-name="rsvpname">ji</span>!</h2>
+    <p class="thanks__text thanks__text--yes" data-hi="आपका जवाब WhatsApp पर जा रहा है। बारात में मिलते हैं — अपने सबसे अच्छे डांस स्टेप्स साथ लाइए!">Your reply is on its way on WhatsApp. See you in the baraat — bring your best dance steps!</p>
+    <p class="thanks__text thanks__text--no" data-hi="आपकी कमी खलेगी। आपके आशीर्वाद के लिए दिल से धन्यवाद!">We will miss you. Thank you from the heart for your blessings!</p>
+    <p class="thanks__small" data-hi="WhatsApp नहीं खुला? ऊपर दिए नंबरों पर फ़ोन कर दीजिए।">WhatsApp did not open? Just call one of the numbers above.</p>
+    <button class="btn btn--rani" id="thanks-close" type="button" data-hi="निमंत्रण पर वापस">Back to the invitation</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="petals" id="petals" aria-hidden="true"></div>
+
+<!-- ============ SETTINGS: couple, dates, events, WhatsApp number and every message the script writes ============ -->
+<script type="application/json" id="site-data">
+{
+  "couple": {
+    "bride": { "en": "Pihu", "hi": "पीहू" },
+    "groom": { "en": "Shaurya", "hi": "शौर्य" },
+    "bride_full": { "en": "Pihu Agarwal", "hi": "पीहू अग्रवाल" },
+    "groom_full": { "en": "Shaurya Mehra", "hi": "शौर्य मेहरा" }
+  },
+  "city": { "en": "Lucknow", "hi": "लखनऊ" },
+  "venue": {
+    "name": { "en": "Gulab Bagh Haveli", "hi": "गुलाब बाग़ हवेली" },
+    "address": { "en": "Old City, Lucknow, Uttar Pradesh", "hi": "पुराना शहर, लखनऊ, उत्तर प्रदेश" },
+    "map": "Lucknow, Uttar Pradesh"
+  },
+  "main_event": "shaadi",
+  "utc_offset_minutes": 330,
+  "rsvp_days_before": 18,
+  "whatsapp": "919714257330",
+  "hashtag": "#{groom}Ki{bride}",
+  "song": "",
+  "events": [
+    { "id": "haldi", "name": { "en": "Haldi", "hi": "हल्दी" }, "date": "2027-02-05", "start": "10:30", "end": "13:30",
+      "place": { "en": "The Aangan (courtyard), Gulab Bagh Haveli", "hi": "आँगन, गुलाब बाग़ हवेली" },
+      "about": { "en": "Turmeric, laughter and a lot of yellow — the first rasam of the wedding.", "hi": "हल्दी, हँसी-ठिठोली और ढेर सारा पीला रंग — शादी की पहली रस्म।" },
+      "dress": { "en": "Sunshine yellow and white — clothes you don't mind getting haldi on!", "hi": "पीला और सफ़ेद — ऐसे कपड़े जिन पर हल्दी लग जाए तो ग़म नहीं!" },
+      "colours": ["#FFC21A", "#FFE680", "#FFFFFF"], "map": "Lucknow, Uttar Pradesh" },
+    { "id": "mehendi", "name": { "en": "Mehendi", "hi": "मेहंदी" }, "date": "2027-02-06", "start": "12:00", "end": "16:00",
+      "place": { "en": "The Bagh lawns (garden), Gulab Bagh Haveli", "hi": "बाग़ का लॉन, गुलाब बाग़ हवेली" },
+      "about": { "en": "Mehendi cones, folk songs and chaat. Find the groom's initial hidden in the bride's mehendi!", "hi": "मेहंदी, लोकगीत और चाट। दुल्हन की मेहंदी में छुपा दूल्हे का नाम ढूँढिए!" },
+      "dress": { "en": "Parrot green and pink — floral prints are very welcome", "hi": "तोता हरा और गुलाबी — फूलों वाले प्रिंट ख़ूब चलेंगे" },
+      "colours": ["#2BB24C", "#9BE36B", "#FF5FA2"], "map": "Lucknow, Uttar Pradesh" },
+    { "id": "sangeet", "name": { "en": "Sangeet", "hi": "संगीत" }, "date": "2027-02-06", "start": "19:30", "end": "23:30",
+      "place": { "en": "Darbar Hall, Gulab Bagh Haveli", "hi": "दरबार हॉल, गुलाब बाग़ हवेली" },
+      "about": { "en": "Both families face off on the dance floor. Practise your steps — Dadi is the judge!", "hi": "दोनों परिवारों का डांस मुक़ाबला। स्टेप्स की तैयारी कर लीजिए — जज हैं दादी जी!" },
+      "dress": { "en": "Rani pink, purple and a little sparkle", "hi": "रानी गुलाबी, बैंगनी और थोड़ी-सी चमक" },
+      "colours": ["#E0115F", "#7B2CBF", "#C9CED6"], "map": "Lucknow, Uttar Pradesh" },
+    { "id": "shaadi", "name": { "en": "Shaadi", "hi": "शादी" }, "date": "2027-02-07", "start": "18:30", "end": "00:30",
+      "place": { "en": "The main courtyard, Gulab Bagh Haveli", "hi": "मुख्य आँगन, गुलाब बाग़ हवेली" },
+      "about": { "en": "Baraat at 6:30 PM, jaimala at 8:00 PM and pheras at the shubh muhurat, 9:15 PM.", "hi": "बारात शाम 6:30 बजे, जयमाला रात 8:00 बजे और फेरे शुभ मुहूर्त में रात 9:15 बजे।" },
+      "dress": { "en": "Festive Indian — red, marigold and gold", "hi": "पारंपरिक — लाल, गेंदा केसरिया और सुनहरा" },
+      "colours": ["#C1121F", "#FF8A1F", "#D4A017"], "map": "Lucknow, Uttar Pradesh" },
+    { "id": "reception", "name": { "en": "Reception", "hi": "रिसेप्शन" }, "date": "2027-02-08", "start": "19:30", "end": "23:00",
+      "place": { "en": "The Rose Garden lawns, Gulab Bagh Haveli", "hi": "रोज़ गार्डन लॉन, गुलाब बाग़ हवेली" },
+      "about": { "en": "Dinner, music and a calmer evening to bless the new couple.", "hi": "डिनर, संगीत और नवदंपति को आशीर्वाद देने की एक सुकून भरी शाम।" },
+      "dress": { "en": "Evening glam — midnight blue, ivory and silver", "hi": "शाम की शान — गहरा नीला, आइवरी और चाँदी" },
+      "colours": ["#1D3557", "#FFF8E7", "#BFC5CC"], "map": "Lucknow, Uttar Pradesh" }
+  ],
+  "text": {
+    "and": { "en": "&", "hi": "और" },
+    "ist": { "en": "IST", "hi": "IST" },
+    "time_range": { "en": "{start} – {end} IST", "hi": "{start} से {end} तक (IST)" },
+    "dayparts": { "en": "", "hi": "रात|सुबह|दोपहर|शाम|रात" },
+    "o_clock": { "en": "", "hi": "बजे" },
+    "abroad": { "en": "that is {time} where you are", "hi": "यानी आपके यहाँ {time}" },
+    "directions": { "en": "Directions", "hi": "रास्ता देखें" },
+    "gcal": { "en": "Google Calendar", "hi": "Google कैलेंडर" },
+    "ics": { "en": "Apple / Outlook", "hi": "Apple / Outlook" },
+    "dress": { "en": "Colour of the day", "hi": "आज का रंग" },
+    "cal_title": { "en": "{event} · {bride} & {groom}'s wedding", "hi": "{event} · {bride} और {groom} की शादी" },
+    "cal_details": { "en": "{about}\nColour of the day: {dress}\nInvitation: {url}", "hi": "{about}\nआज का रंग: {dress}\nनिमंत्रण: {url}" },
+    "page_title": { "en": "{bride} & {groom} · Shubh Vivah · {date}", "hi": "{bride} और {groom} · शुभ विवाह · {date}" },
+    "share_title": { "en": "{bride} & {groom} · Shubh Vivah", "hi": "{bride} और {groom} · शुभ विवाह" },
+    "share_text": { "en": "{bride} & {groom} are getting married on {date} in {city}! Here is the invitation:", "hi": "{bride} और {groom} की शादी {date} को {city} में है! यह रहा निमंत्रण:" },
+    "copied": { "en": "Link copied — paste it in your family group!", "hi": "लिंक कॉपी हो गया — फ़ैमिली ग्रुप में भेज दीजिए!" },
+    "address_copied": { "en": "Address copied", "hi": "पता कॉपी हो गया" },
+    "name_needed": { "en": "Please write your name first", "hi": "पहले अपना नाम लिखिए" },
+    "answer_yes": { "en": "Yes, we'll be there!", "hi": "हाँ, ज़रूर आएंगे!" },
+    "answer_no": { "en": "Sorry, we can't come", "hi": "माफ़ कीजिए, नहीं आ पाएंगे" },
+    "none": { "en": "-", "hi": "-" },
+    "wa_message": {
+      "en": "Namaste! RSVP for {bride} & {groom}'s wedding\nName: {name}\nComing: {answer}\nPeople: {count}\nFunctions: {events}\nBlessing: {message}",
+      "hi": "नमस्ते! {bride} और {groom} की शादी के लिए जवाब\nनाम: {name}\nआएंगे: {answer}\nकितने लोग: {count}\nरस्में: {events}\nआशीर्वाद: {message}"
+    },
+    "thanks_name": { "en": "ji", "hi": "जी" }
+  }
+}
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>
