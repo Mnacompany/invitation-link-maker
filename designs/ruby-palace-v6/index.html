@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Riya &amp; Karan · Wedding Invitation</title>
+<meta name="description" content="Riya and Karan invite you to their wedding at Suvarna Haveli, Jaipur.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f8f2e7">
+<meta property="og:title" content="Wedding Invitation">
+<meta property="og:description" content="You are invited to our wedding celebrations.">
+<meta property="og:image" content="assets/palace-dawn.webp">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&family=Amita:wght@400;700&display=swap">
+<link rel="preload" href="assets/fonts/pinyon-script.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/door-left.webp" as="image">
+<link rel="preload" href="assets/door-right.webp" as="image">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="gated">
+
+<!-- ============ OPENING: the envelope with a palace inside ============ -->
+<div class="gate-back" id="gate-back" aria-hidden="true">
+  <img class="fall p1" src="assets/petal-1.webp" alt=""><img class="fall p2" src="assets/petal-2.webp" alt=""><img class="fall p3" src="assets/petal-2.webp" alt="">
+  <img class="fall p4" src="assets/petal-1.webp" alt=""><img class="fall p5" src="assets/petal-2.webp" alt=""><img class="fall p6" src="assets/petal-1.webp" alt="">
+  <div class="env-shadow" id="env-shadow"></div>
+</div>
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-label="Open your wedding invitation">
+  <canvas class="tunnel" id="tunnel" aria-hidden="true"></canvas>
+  <div class="gate-top" id="gate-top">
+    <p class="kicker">With love, an invitation for</p>
+    <p class="gate-for" data-f="to-or-you">you &amp; your family</p>
+  </div>
+  <div class="env" id="env">
+    <div class="door left" id="door-l">
+      <div class="face"><img src="assets/door-left.webp" alt="" width="509" height="1364">
+        <span class="d-name" data-f="bride">Riya</span><span class="d-amp" aria-hidden="true">&amp;</span>
+        <span class="d-date"><b data-f="date-long">18 April 2027</b><i data-f="weekday">Sunday</i></span><span class="shade"></span></div>
+      <div class="lining"></div>
+    </div>
+    <div class="door right" id="door-r">
+      <div class="face"><img src="assets/door-right.webp" alt="" width="509" height="1364">
+        <span class="d-name" data-f="groom">Karan</span>
+        <span class="d-date"><b>Suvarna Haveli</b><i data-f="city">Jaipur</i></span><span class="shade"></span></div>
+      <div class="lining"></div>
+    </div>
+    <button class="seal" id="seal" type="button" aria-label="Open the invitation"><img src="assets/seal.webp" alt="" width="264" height="264"></button>
+  </div>
+  <div class="gate-hint" id="gate-hint">
+    <p class="hint-main" aria-hidden="true">Tap the seal</p>
+    <button class="gate-skip" id="gate-skip" type="button">Skip the opening</button>
+  </div>
+</div>
+
+<!-- ============ always-there controls ============ -->
+<button class="music" id="music" type="button" aria-pressed="false" aria-label="Play music">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
+  <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+</button>
+
+<main id="main">
+
+<!-- ============ 1 · HERO ============ -->
+<section class="hero" id="home" aria-labelledby="hero-names">
+  <div class="hero-view" aria-hidden="true">
+    <img class="dawn" src="assets/palace-dawn.webp" alt="" width="1021" height="2974">
+    <i class="mist"></i><i class="mist m2"></i><i class="ring"></i><i class="ring r2"></i>
+    <img class="drift d1" src="assets/petal-1.webp" alt=""><img class="drift d2" src="assets/petal-2.webp" alt=""><img class="drift d3" src="assets/petal-2.webp" alt=""><img class="drift d4" src="assets/petal-1.webp" alt=""><img class="drift d5" src="assets/petal-2.webp" alt="">
+  </div>
+  <img class="hang-f l" src="assets/flowers/latkan-1-ruby.webp" alt="" aria-hidden="true"><img class="hang-f r" src="assets/flowers/latkan-1-ruby.webp" alt="" aria-hidden="true">
+  <canvas class="front" id="front" aria-hidden="true"></canvas>
+  <img class="niche-lamp l" src="assets/jhumar-ornament.webp" alt="" aria-hidden="true"><img class="niche-lamp r" src="assets/jhumar-ornament.webp" alt="" aria-hidden="true">
+  <img class="niche-hathi l" src="assets/paper-elephant.webp" alt="" aria-hidden="true" loading="lazy"><img class="niche-hathi r" src="assets/paper-elephant.webp" alt="" aria-hidden="true" loading="lazy">
+  <p class="shloka" lang="hi">॥ श्री गणेशाय नमः ॥</p>
+  <div class="hero-text">
+    <h1 class="names foil" id="hero-names"><span class="n1"><span data-f="bride">Riya</span></span> <span class="n2"><span class="amp">&amp;</span> <span data-f="groom">Karan</span></span></h1>
+    <p class="hero-line">are getting married</p>
+    <div class="hero-date">
+      <span data-f="weekday">Sunday</span>
+      <b data-f="date-long">18 April 2027</b>
+      <span>Suvarna Haveli, <span data-f="city">Jaipur</span></span>
+    </div>
+  </div>
+  <a class="scroll-cue" href="#invitation" aria-label="Go to the invitation"><i aria-hidden="true"></i></a>
+  <div class="edge up" aria-hidden="true"><i class="blush"></i><i class="rose"></i><i class="ruby"></i></div>
+</section>
+
+<!-- ============ 2 · THE INVITATION ============ -->
+<section class="ruby-room" id="invitation">
+ <img class="hang l" src="assets/jhumar-ornament.webp" width="256" height="384" alt="" aria-hidden="true"><img class="hang r" src="assets/jhumar-ornament.webp" width="256" height="384" alt="" aria-hidden="true">
+ <div class="chapter invitation">
+  <div class="letter" data-paper="letter">
+    <h2 class="unseen">The invitation</h2>
+    <img class="ganesh" src="assets/ganesh-blessing.webp" alt="Lord Ganesha giving his blessing" width="450" height="600">
+    <p class="letter-hindi" lang="hi">शुभ विवाह</p>
+    <p class="letter-lead">Together with their families</p>
+    <p class="parents"><span class="nb">Mrs. Naina &amp;</span> <span class="nb">Mr. Dev Malhotra</span></p>
+    <p class="letter-body">request the honour of your presence at the wedding of their daughter</p>
+    <p class="letter-name" data-f="bride">Riya</p>
+    <p class="letter-with">with</p>
+    <p class="letter-name" data-f="groom">Karan</p>
+    <p class="letter-body">son of</p>
+    <p class="parents"><span class="nb">Mrs. Leela &amp;</span> <span class="nb">Mr. Vikram Mehta</span></p>
+    <div class="letter-rule" aria-hidden="true"><i></i><b></b><i></i></div>
+    <p class="letter-when"><span data-f="weekday">Sunday</span>, <span data-f="date-long">18 April 2027</span></p>
+    <p class="letter-where">Suvarna Haveli, <span data-f="city">Jaipur</span></p>
+    <p class="letter-note">Your blessings and your presence are the only gifts we wish for.</p>
+  </div>
+ </div>
+ <nav class="ways" aria-label="Go straight to">
+  <a href="#events"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27V15Q5 11 8.5 10Q9 6 12.5 6.2Q14 3.4 16 3Q18 3.4 19.5 6.2Q23 6 23.5 10Q27 11 27 15V27Z"/><path d="M11 27v-8q0-4 5-6q5 2 5 6v8"/></svg>The events</a>
+  <a href="#venue"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 29Q6 18.500 6 12.500A10 9.500 0 0 1 26 12.500Q26 18.500 16 29Z"/><circle cx="16" cy="12.500" r="3.600"/></svg>Directions</a>
+  <a href="#rsvp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 8h24v17H4zM4 8l12 10L28 8"/></svg>Your reply</a>
+ </nav>
+</section>
+
+<!-- ============ 3 · SAVE THE DATE ============ -->
+<section class="chapter savedate" id="date">
+  <div class="edge down" aria-hidden="true"><i class="blush"></i><i class="rose"></i><i class="ruby"></i></div>
+  <p class="chapter-no">Mark the day</p>
+  <h2 class="title">Save the Date</h2>
+  <div class="cal-card" data-paper="niche">
+    <p class="cal-month"><span data-f="month-name">April</span> <span data-f="year">2027</span></p>
+    <div class="cal-grid" id="cal-grid" role="grid" aria-label="Calendar of the wedding month"></div>
+    <p class="cal-line"><span data-f="weekday">Sunday</span>, <span data-f="day-month">18 April</span></p>
+  </div>
+    <div class="countdown" id="countdown" aria-live="polite">
+      <div><b id="cd-d">116</b><span>Days</span></div>
+      <div><b id="cd-h">00</b><span>Hours</span></div>
+      <div><b id="cd-m">00</b><span>Minutes</span></div>
+    </div>
+    <p class="cd-done" id="cd-done" hidden></p>
+    <button class="btn ruby" id="save-date" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+      Add to my calendar
+    </button>
+</section>
+
+<!-- ============ 4 · THE CELEBRATIONS ============ -->
+<section class="chapter events" id="events">
+  <div class="toran" aria-hidden="true"></div>
+  <h2 class="title">The Celebrations</h2>
+  <p class="intro">Two days, four gatherings, one haveli.</p>
+  <div class="event-list" id="event-list"></div>
+</section>
+
+<!-- ============ 5 · OUR STORY ============ -->
+<section class="pink-room" id="story">
+ <div class="edge up" aria-hidden="true"><i class="rose"></i><i class="blush"></i><i class="pink"></i></div>
+ <div class="chapter story">
+  <div class="jewel"><img class="jewel-photo" src="assets/portrait.webp" alt="Riya and Karan under a palace arch" width="1080" height="1446" loading="lazy"><img class="jewel-frame" src="assets/jewel-frame.webp" alt="" width="768" height="1152" loading="lazy"></div>
+  <h2 class="title">Our Story</h2>
+  <p class="story-text">A borrowed umbrella, two cups of chai and a conversation neither of us wanted to end. The smallest moments became our favourite place, and now we want to share the biggest one with you.</p>
+  <div class="prints">
+    <figure><img src="assets/gallery-hands.webp" alt="Hands with fresh mehendi beside a red rose" width="1080" height="1446" loading="lazy"><figcaption>find his name</figcaption></figure>
+    <figure><img src="assets/gallery-garden.webp" alt="Walking hand in hand through a rose garden" width="1080" height="1446" loading="lazy"><figcaption>the way home</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<!-- ============ 6 · THE VENUE & GUEST GUIDE ============ -->
+<section class="chapter venue" id="venue">
+  <div class="venue-pic" data-window="venue"><div class="seen"><img src="assets/venue-courtyard-v2.webp" alt="The courtyard of Suvarna Haveli with a lotus pool" width="1536" height="1024" loading="lazy"></div></div>
+  <div class="venue-card">
+  <p class="chapter-no">Meet us at</p>
+  <h2 class="unseen">The venue</h2>
+  <h3 class="venue-name">Suvarna Haveli</h3>
+  <p class="venue-addr">Amer Road, near Jal Mahal, <span data-f="city">Jaipur</span></p>
+  <div class="btn-row">
+    <a class="btn ruby" id="map-venue" target="_blank" rel="noopener" href="#">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.8 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></svg>
+      Open in Maps
+    </a>
+    <button class="btn line" id="copy-address" type="button">Copy address</button>
+  </div>
+  </div>
+
+  <ul class="guide">
+    <li>
+      <img src="assets/art/icon-car.svg" alt="" width="64" height="64">
+      <div><b>Getting there</b><p>25 minutes from <span data-f="city">Jaipur</span> airport. We will send a car.</p></div>
+    </li>
+    <li>
+      <img src="assets/art/icon-stay.svg" alt="" width="64" height="64">
+      <div><b>Where to stay</b><p>Rooms are held for you at the haveli. Just ask.</p></div>
+    </li>
+    <li>
+      <img src="assets/art/icon-sun.svg" alt="" width="64" height="64">
+      <div><b>The weather</b><p>Warm days, cool evenings. Bring a light shawl.</p></div>
+    </li>
+  </ul>
+</section>
+
+<!-- ============ 7 · REPLY ============ -->
+<section class="ruby-room rsvp-room" id="rsvp">
+ <div class="screen" aria-hidden="true"></div>
+ <img class="hang l" src="assets/jhumar-ornament.webp" width="256" height="384" alt="" aria-hidden="true"><img class="hang r" src="assets/jhumar-ornament.webp" width="256" height="384" alt="" aria-hidden="true">
+ <div class="chapter rsvp">
+  <form class="reply" id="reply" data-paper="letter" novalidate>
+    <img class="reply-seal" src="assets/seal.webp" alt="" aria-hidden="true" width="264" height="264" loading="lazy">
+    <h2 class="title">Kindly Reply</h2>
+    <p class="reply-by">by <b data-f="reply-by">28 March 2027</b></p>
+    <label class="field">
+      <span>Your name</span>
+      <input id="r-name" name="name" type="text" autocomplete="name" placeholder="e.g. The Sharma family" required>
+    </label>
+    <p class="r-error" id="r-error" hidden>Please write your name so the family knows who is coming.</p>
+    <fieldset class="field">
+      <legend>Will you join us?</legend>
+      <div class="ticks">
+        <label class="tick"><input type="radio" name="come" value="yes" checked><span>Joyfully accept</span></label>
+        <label class="tick"><input type="radio" name="come" value="no"><span>Regretfully decline</span></label>
+      </div>
+    </fieldset>
+    <div class="field" id="count-field">
+      <span class="label">How many of you?</span>
+      <div class="stepper">
+        <button type="button" id="g-minus" aria-label="One fewer guest">−</button>
+        <output id="g-n" aria-live="polite">2</output>
+        <button type="button" id="g-plus" aria-label="One more guest">+</button>
+      </div>
+    </div>
+    <fieldset class="field" id="which-field">
+      <legend>You will attend</legend>
+      <div class="ticks two" id="r-events"></div>
+    </fieldset>
+    <label class="field">
+      <span>A blessing for the couple <em>(optional)</em></span>
+      <textarea id="r-note" rows="2" placeholder="A few words for Riya and Karan"></textarea>
+    </label>
+    <button class="btn ruby wide" type="submit">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.4l1.4-4.2a8.5 8.5 0 1 1 15.6-4.6z"/></svg>
+      Send on WhatsApp
+    </button>
+    <p class="fine">It opens in WhatsApp, ready to send. Nothing is stored here.</p>
+  </form>
+  <div class="thanks" id="thanks" hidden>
+    <img src="assets/folio-cover.webp" alt="" aria-hidden="true">
+    <p class="thanks-title">Thank you, <span id="thanks-name"></span></p>
+    <p>Your reply is ready in WhatsApp — just press send. We can't wait to celebrate with you.</p>
+  </div>
+  <p class="contact">Questions? <a id="call" href="tel:+919714257330">Call Rohan, the bride's brother</a></p>
+ </div>
+</section>
+
+<!-- ============ 8 · FAREWELL: back out through the arches, and the envelope closes ============ -->
+<section class="farewell" id="farewell" aria-label="Farewell">
+  <div class="edge down" aria-hidden="true"><i class="blush"></i><i class="rose"></i><i class="ruby"></i></div>
+  <div class="last-stage" id="last-stage">
+    <div class="gate-back" id="last-back" aria-hidden="true">
+      <img class="fall p1" src="assets/petal-1.webp" alt=""><img class="fall p2" src="assets/petal-2.webp" alt=""><img class="fall p5" src="assets/petal-2.webp" alt=""><img class="fall p6" src="assets/petal-1.webp" alt="">
+      <div class="env-shadow"></div>
+    </div>
+    <div class="last-palace" id="last-palace">
+      <canvas class="sky" id="sky" aria-hidden="true"></canvas>
+      <img class="dawn" src="assets/palace-stars.webp" alt="" width="1021" height="2974" loading="lazy">
+      <canvas class="lights" id="lights" aria-hidden="true"></canvas>
+      <canvas class="front" id="last-front" aria-hidden="true"></canvas>
+      <img class="niche-lamp l" src="assets/jhumar-ornament.webp" alt="" aria-hidden="true"><img class="niche-lamp r" src="assets/jhumar-ornament.webp" alt="" aria-hidden="true">
+  <img class="niche-hathi l" src="assets/paper-elephant.webp" alt="" aria-hidden="true" loading="lazy"><img class="niche-hathi r" src="assets/paper-elephant.webp" alt="" aria-hidden="true" loading="lazy">
+      <div class="last-words" id="last-words"><p class="last-names"><span class="n1"><span data-f="bride">Riya</span></span> <span class="n2"><span class="amp">&amp;</span> <span data-f="groom">Karan</span></span></p><p>Your presence will complete our celebration.</p></div>
+    </div>
+    <canvas class="tunnel" id="last-tunnel" aria-hidden="true"></canvas>
+    <div class="gate-top" id="last-top">
+      <p class="kicker">Until we meet in <span data-f="city">Jaipur</span></p>
+      <p class="gate-for">with all our love</p>
+    </div>
+    <div class="env" id="last-env">
+      <div class="door left">
+        <div class="face"><img loading="lazy" src="assets/door-left.webp" alt="" width="509" height="1364">
+          <span class="d-name" data-f="bride">Riya</span><span class="d-amp" aria-hidden="true">&amp;</span>
+          <span class="d-date"><b data-f="date-long">18 April 2027</b><i data-f="weekday">Sunday</i></span><span class="shade"></span></div>
+        <div class="lining"></div>
+      </div>
+      <div class="door right">
+        <div class="face"><img loading="lazy" src="assets/door-right.webp" alt="" width="509" height="1364">
+          <span class="d-name" data-f="groom">Karan</span>
+          <span class="d-date"><b>Suvarna Haveli</b><i data-f="city">Jaipur</i></span><span class="shade"></span></div>
+        <div class="lining"></div>
+      </div>
+      <div class="seal" id="last-seal"><img loading="lazy" src="assets/seal.webp" alt="" width="264" height="264"></div>
+    </div>
+    <div class="gate-hint last-hint" id="last-hint">
+      <p class="last-family">The Malhotra &amp; Mehta families</p>
+      <p class="last-tag" data-f="hashtag">#RiyaWedsKaran</p>
+      <button class="btn ruby" id="share" type="button">Share the invitation</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script type="application/json" id="site-data">
+{
+  "bride": "Riya",
+  "groom": "Karan",
+  "wedding": "2027-04-18",
+  "city": "Jaipur",
+  "whatsapp": "919714257330",
+  "reply_days_before": 21,
+  "hashtag": "#{B}Weds{G}",
+  "venue": "Suvarna Haveli",
+  "address": "Amer Road, near Jal Mahal",
+  "events": [
+    { "key": "mehendi", "look": "day", "name": "Mehendi & Haldi", "short": "Mehendi", "hindi": "मेहंदी और हल्दी", "day": -1, "time": "11:00", "hours": 4,
+      "place": "The Jasmine Courtyard", "film": "mehendi-live",
+      "ritual": "Turmeric for a glow, henna for luck, and his name hidden somewhere in her mehendi.",
+      "wear": "Yellows, saffron and leaf green", "colours": ["#e0a526", "#f2cf63", "#7a8f3a"] },
+    { "key": "sangeet", "look": "night", "name": "Sangeet", "hindi": "संगीत", "day": -1, "time": "19:00", "hours": 4,
+      "place": "The Sheesh Mahal", "film": "sangeet-live",
+      "ritual": "Folk songs, family performances and a dance floor that belongs to everyone.",
+      "wear": "Jewel tones — emerald, ruby, sapphire", "colours": ["#0f6b4f", "#9b1b30", "#23418e"] },
+    { "key": "pheras", "look": "door", "name": "The Wedding", "short": "Wedding", "hindi": "फेरे", "day": 0, "time": "18:30", "hours": 3,
+      "place": "The Lotus Mandap", "film": "vows-live",
+      "ritual": "Garlands are exchanged, the sacred fire is lit, and seven pheras bind two families into one.",
+      "baraat": { "hindi": "बारात", "name": "The Baraat", "minutes_before": 60, "place": "From the Suraj Gate", "text": "Turbans on, dhol ready! Come and dance {G} all the way to the haveli doors." },
+      "wear": "Ivory, gold and blush", "colours": ["#f4ead8", "#c99a3d", "#e8b4b0"] },
+    { "key": "reception", "look": "hall", "picture": "evening-couple", "name": "Reception Dinner", "short": "Reception", "hindi": "स्वागत समारोह", "day": 0, "time": "21:30", "hours": 3,
+      "place": "The Crimson Hall",
+      "ritual": "Dinner by candlelight, blessings from the elders and their first dance as husband and wife.",
+      "wear": "Rich evening silks", "colours": ["#7c1738", "#b8955b", "#2f1d14"] }
+  ],
+  "words": {
+    "days": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "months": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+    "dow": ["S", "M", "T", "W", "T", "F", "S"],
+    "am": "AM", "pm": "PM",
+    "you": "you & your family",
+    "wear": "What to wear",
+    "map": "Directions", "all_events": "All the celebrations",
+    "today": "Today is the day — we are getting married!",
+    "married": "We are married — thank you for your blessings.",
+    "toast_copied": "Address copied", "toast_link": "Link copied — paste it anywhere to share",
+    "cal_title": "{E} · {B} & {G}", "cal_wedding": "Wedding of {B} & {G}",
+    "wa_hello": "Namaste! Our reply to the wedding of {B} & {G}:",
+    "wa_name": "Name", "wa_coming": "Coming", "wa_yes": "Yes, joyfully", "wa_no": "Sadly, no",
+    "wa_guests": "Number of guests", "wa_events": "Attending", "wa_note": "Blessing",
+    "share_text": "You are invited to the wedding of {B} & {G}",
+    "doc_title": "{B} & {G} · Wedding Invitation",
+    "music_on": "Play music", "music_off": "Pause music"
+  }
+}
+</script>
+<script src="js/paper.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
